@@ -1,8 +1,8 @@
 """Append/replace Instagram results for the synthesis top list.
 stdin lines: slug|handle|confidence|followers|evidence   (later lines replace earlier ones for the same slug)
 Writes data/ig_top300_results.csv; `--next N` prints the next N targets without a result."""
-import csv, sys
-TP, RP = "data/ig_top300_targets.csv", "data/ig_top300_results.csv"
+import csv, os, sys
+TP, RP = os.environ.get("IG_TP", "data/ig_top300_targets.csv"), os.environ.get("IG_RP", "data/ig_top300_results.csv")
 T = {r["slug"]: r for r in csv.DictReader(open(TP))}
 F = ["slug", "name", "instagram", "confidence", "followers_snippet", "evidence"]
 try:
