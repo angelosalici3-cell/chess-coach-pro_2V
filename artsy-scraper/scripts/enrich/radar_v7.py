@@ -186,10 +186,10 @@ for r in csv.DictReader(open(os.path.join(H, "listings.csv"), encoding="utf-8"))
 # ---------- 5. Instagram ----------
 IG = {}
 IG_ROWS = list(csv.DictReader(open(os.path.join(DATA, "ig_search_results.csv"), encoding="utf-8")))
-for _f in ("ig_top300_results.csv", "ig_retry2_results.csv"):  # later searches override earlier ones
+for _f in ("ig_top300_results.csv", "ig_retry2_results.csv", "ig_retry3_results.csv"):  # later searches override earlier ones
     _top = os.path.join(DATA, _f)
     if os.path.exists(_top):
-        IG_ROWS += [r for r in csv.DictReader(open(_top, encoding="utf-8")) if not (_f == "ig_retry2_results.csv" and r["confidence"] in ("nessuna", "bassa"))]
+        IG_ROWS += [r for r in csv.DictReader(open(_top, encoding="utf-8")) if not (_f in ("ig_retry2_results.csv", "ig_retry3_results.csv") and r["confidence"] in ("nessuna", "bassa"))]
 for r in IG_ROWS:
     if r["slug"] in IG and not (r["instagram"] and r["confidence"] in ("alta", "media")):
         IG.pop(r["slug"])
