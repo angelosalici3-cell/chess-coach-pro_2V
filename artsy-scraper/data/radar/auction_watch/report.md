@@ -1,13 +1,17 @@
-# Controllo aste del 2026-11-28
+# Controllo aste del 2026-12-03
 
-Artisti controllati: 58. Lotti trovati: 3, di cui nuovi rispetto ai controlli precedenti: 0.
+Artisti controllati: 58. Lotti trovati: 4, di cui nuovi rispetto ai controlli precedenti: 4.
 
 ## Nuovi
 
-Nessun lotto nuovo.
+- **Adel Abdessemed**, «Arabian horse (2 – on green book vol. 2)» (Sculpture) · Artcurial, Twenty One Contemporary · 2026-12-04 · lotto 862 · stima €4,000–€6,000 · https://www.artsy.net/artist/adel-abdessemed/auction-results
+- **Cameron Platter**, «Shit Happens» (Sculpture) · Strauss & Co, November ART · 2026-12-07 · lotto 558 · stima ZAR R40,000–R60,000 · https://www.artsy.net/artist/cameron-platter/auction-results
+- **Cameron Platter**, «Green Eyes» (Work on Paper) · Strauss & Co, November ART · 2026-12-07 · lotto 298 · stima ZAR R20,000–R30,000 · https://www.artsy.net/artist/cameron-platter/auction-results
+- **Jose Dávila**, «Topologies of Light IV» (n.d.) · Christie's, First Open | Post-War & Contemporary Art · 2026-12-15 · lotto 218 · stima US$15,000–US$20,000 · https://www.artsy.net/artist/jose-davila/auction-results
 
 ## Tutti i lotti in corso o annunciati
 
-- **Juan Araujo**, «Livia Garden II» (Painting) · Artcurial, Post-War & Contemporain · 2026-12-03 · lotto 708 · stima €1,500–€2,500 · https://www.artsy.net/artist/juan-araujo/auction-results
-- **Mark Manders**, «Studie voor een kamer uit zelfportrait als gebouw» (Sculpture) · Christie's, Live Auction 24952 Collection Mia Van Hool, L'audace à l'oeuvre · 2026-12-02 · lotto 46 · stima €10,000–€15,000 · https://www.artsy.net/artist/mark-manders/auction-results
-- **Mark Manders**, «Documented Assignment» (Sculpture) · Christie's, Live Auction 24952 Collection Mia Van Hool, L'audace à l'oeuvre · 2026-12-02 · lotto 47 · stima €4,000–€6,000 · https://www.artsy.net/artist/mark-manders/auction-results
+- **Adel Abdessemed**, «Arabian horse (2 – on green book vol. 2)» (Sculpture) · Artcurial, Twenty One Contemporary · 2026-12-04 · lotto 862 · stima €4,000–€6,000 · https://www.artsy.net/artist/adel-abdessemed/auction-results
+- **Cameron Platter**, «Shit Happens» (Sculpture) · Strauss & Co, November ART · 2026-12-07 · lotto 558 · stima ZAR R40,000–R60,000 · https://www.artsy.net/artist/cameron-platter/auction-results
+- **Cameron Platter**, «Green Eyes» (Work on Paper) · Strauss & Co, November ART · 2026-12-07 · lotto 298 · stima ZAR R20,000–R30,000 · https://www.artsy.net/artist/cameron-platter/auction-results
+- **Jose Dávila**, «Topologies of Light IV» (n.d.) · Christie's, First Open | Post-War & Contemporary Art · 2026-12-15 · lotto 218 · stima US$15,000–US$20,000 · https://www.artsy.net/artist/jose-davila/auction-results
