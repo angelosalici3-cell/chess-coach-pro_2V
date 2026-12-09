@@ -37,7 +37,7 @@ NO_DECIMALS = {"JPY", "KRW", "HUF", "TWD"}  # Artsy gives these "low" values wit
 NOT_UNIQUE = re.compile(r"print|ephemera|merchandise|book|portfolio|poster|multiple", re.I)
 EDITION = re.compile(r"\bedition\b|\bed\.\s*\d|\b\d+\s*/\s*\d+\b|screenprint|silkscreen|lithograph|giclee|giclée|offset|etching|serigraph|"
                      r"vinyl|resin toy|cast resin|louis vuitton|supreme|be@rbrick|bearbrick|skate ?deck|care card|morocco|bound in|press\]", re.I)
-OLD_WORK = re.compile(r"\b(xv|xvi|xvii|xviii|xix)e\s+si[eè]cle|\b1[5-8]th century|\bmoghol|\bmughal", re.I)  # misattributed antiques
+OLD_WORK = re.compile(r"\b(xv|xvi|xvii|xviii|xix)e\s+si[eè]cle|\b1[5-8]th century|\bmoghol|\bmughal|\bkangra|\bpahari|\brajasthan", re.I)  # misattributed antiques
 UNIQUE_PHOTO = re.compile(r"unique|polaroid|photogram|daguerreotype|tintype|hand-painted|hand painted", re.I)
 F = ["group", "score", "quadrant", "artist", "artist_slug", "auction_house", "sale", "date", "lot", "title", "category", "medium",
      "dimensions", "estimate", "low_eur", "current_bid", "suggested_offer_eur", "source", "url", "key"]
