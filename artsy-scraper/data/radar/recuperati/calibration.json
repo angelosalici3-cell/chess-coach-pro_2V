@@ -1,0 +1,8 @@
+{
+ "recovered_input": 2361,
+ "with_score": 1119,
+ "watch": 516,
+ "watch_score_ge_60": 219,
+ "calibration_artists": 2653,
+ "spearman_reduced_vs_synthesis": 0.791
+}

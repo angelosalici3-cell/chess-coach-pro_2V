@@ -12,7 +12,8 @@ reduced score built from what the matrix also has, then calibrated on the matrix
 The same reduced score is computed for the matrix artists eligible for the synthesis score, and each
 recovered artist's reduced score is mapped to the synthesis score with the same rank (quantile mapping):
 `score_equiv` can then be read on the synthesis scale (e.g. the watch threshold of 60).
-Outputs: out_dir/recuperati.csv (all), out_dir/recuperati_watch.csv (slug,name,score for the wide auction watch),
+Outputs: out_dir/recuperati.csv (all, with museum acquisitions from data/radar/musei/acquisizioni.csv when present),
+         out_dir/recuperati_watch.csv (slug,name,score for the wide auction watch: born 1940 or later, >= 3 lots, median <= 10,000 USD),
          out_dir/calibration.json
 """
 import bisect, collections, csv, json, os, statistics, sys
@@ -92,10 +93,17 @@ for r in csv.DictReader(open(SIG, encoding="utf-8")):
                 "unique_under_5k_usd_3y": sum(1 for x in uniq3 if float(x["cents_usd"]) / 100 <= 5400),
                 "score_reduced": round(rs, 1) if rs is not None else "", "score_equiv": round(equiv(rs), 1) if rs is not None else "",
                 "profile_url": r["profile_url"]})
+_mus = os.path.join(os.path.dirname(os.path.abspath(MATRIX)), "musei", "acquisizioni.csv")
+MUS = {r["slug"]: r for r in csv.DictReader(open(_mus, encoding="utf-8"))} if os.path.exists(_mus) else {}
+for x in out:
+    m = MUS.get(x["slug"]) or {}
+    x["museum_acq_5y"] = m.get("acq_5y", ""); x["museum_acq_by"] = m.get("acq_by_museum", "")
 out.sort(key=lambda x: -(x["score_equiv"] or 0))
 os.makedirs(OUT, exist_ok=True)
 w = csv.DictWriter(open(os.path.join(OUT, "recuperati.csv"), "w", newline="", encoding="utf-8"), fieldnames=list(out[0])); w.writeheader(); w.writerows(out)
-watch = [x for x in out if x["score_equiv"] != "" and x["lots_sold_10y"] >= 3 and (x["median_usd_10y"] or 1e12) <= 10000]
+# watch: known birth year from 1940 on (Artsy often lacks death dates, so older or undated artists may be dead)
+watch = [x for x in out if x["score_equiv"] != "" and x["lots_sold_10y"] >= 3 and (x["median_usd_10y"] or 1e12) <= 10000
+         and str(x["birth_year"]).isdigit() and int(x["birth_year"]) >= 1940]
 w = csv.DictWriter(open(os.path.join(OUT, "recuperati_watch.csv"), "w", newline="", encoding="utf-8"), fieldnames=["slug", "name", "score"])
 w.writeheader(); w.writerows({"slug": x["slug"], "name": x["name"], "score": x["score_equiv"]} for x in watch)
 summary = {"recovered_input": len(out), "with_score": sum(1 for x in out if x["score_equiv"] != ""),
