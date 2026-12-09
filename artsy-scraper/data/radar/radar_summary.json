@@ -30,17 +30,17 @@
   "deceased_flagged_from_instagram_search": 116
  },
  "transitions": {
-  "insider->insider": 1222,
-  "emerging->insider": 524,
-  "emerging->established": 84,
   "emerging->emerging": 1230,
-  "established->established": 376,
-  "hype->hype": 234,
-  "hype->established": 63,
-  "established->insider": 118,
-  "emerging->hype": 352,
-  "hype->emerging": 75,
   "insider->established": 170,
-  "hype->insider": 69
+  "hype->hype": 234,
+  "established->established": 376,
+  "emerging->hype": 352,
+  "emerging->insider": 524,
+  "insider->insider": 1222,
+  "hype->emerging": 75,
+  "established->insider": 118,
+  "hype->insider": 69,
+  "emerging->established": 84,
+  "hype->established": 63
  }
 }

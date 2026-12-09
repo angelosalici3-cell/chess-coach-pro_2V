@@ -1,9 +1,9 @@
 rank,slug,name,nationality,age,quadrant,score_synthesis,score_parts,unique_sold_3y,unique_under_5k_eur,median_under_5k_eur,price_1m2_eur,sell_through_10y,price_to_estimate_last3y,museum_collections,biennials,top_galleries,momentum_signals,ig_followers,instagram,adj_growth_pct_per_year,pick_tier,pick_reason
 1,neil-beloufa,Neïl Beloufa,Algerian,41,insider,83.7,rec=98;mom=72;pub=83;value=69;solid=71;net=100,3,2,2299,,88.9,1.07,2,6,Mendes Wood DM,,,,,Riconoscimento forte,"41 anni, 6 biennali, Mendes Wood DM; si vende l'89% dei lotti, sopra la stima."
-2,mark-manders,Mark Manders,Dutch,58,insider,80.1,rec=99;mom=32;pub=90;value=86;solid=82,4,2,1040,7021,90.0,1.47,8,7,Tanya Bonakdar Gallery; Xavier Hufkens,,,,,Riconoscimento forte,"8 collezioni museali e 7 biennali, Tanya Bonakdar e Xavier Hufkens; si vende il 90% dei lotti, a 1,5 volte la stima. Sotto 5.000 € passano soprattutto opere su carta."
-3,martin-boyce,Martin Boyce,Scottish,59,insider,80.0,rec=94;mom=65;pub=77;value=75;solid=74,3,3,3748,,92.9,1.1,2,2,Esther Schipper; Galerie Eva Presenhuber; Tanya Bonakdar Gallery,,,,,Riconoscimento forte,"Esther Schipper, Eva Presenhuber e Tanya Bonakdar; si vende il 93% dei lotti. Tutte e tre le opere uniche degli ultimi 3 anni sotto 5.000 €."
-4,michael-e-smith,Michael E. Smith,American,49,insider,78.7,rec=94;mom=65;pub=64;value=75;solid=80,3,2,3290,9775,100.0,1.2,3,3,,,,,,Riconoscimento forte,"3 collezioni museali e 3 biennali; ogni lotto offerto è stato venduto, a 1,2 volte la stima."
-5,klara-liden,Klara Liden,Swedish,47,insider,78.4,rec=99;mom=69;pub=74;value=54;solid=80,8,4,3506,74856,76.9,1.65,6,7,Sadie Coles HQ,,,,,Riconoscimento forte,"6 collezioni museali e 7 biennali, Sadie Coles HQ; prezzo 1,65 volte la stima. Metà delle opere uniche vendute negli ultimi 3 anni è sotto 5.000 €."
+2,mark-manders,Mark Manders,Dutch,58,insider,82.1,rec=99;mom=32;pub=90;value=86;solid=82;mus=100,4,2,1040,7021,90.0,1.47,8,7,Tanya Bonakdar Gallery; Xavier Hufkens,,,,,Riconoscimento forte,"8 collezioni museali e 7 biennali, Tanya Bonakdar e Xavier Hufkens; si vende il 90% dei lotti, a 1,5 volte la stima. Sotto 5.000 € passano soprattutto opere su carta."
+3,klara-liden,Klara Liden,Swedish,47,insider,80.5,rec=99;mom=69;pub=74;value=54;solid=80;mus=100,8,4,3506,74856,76.9,1.65,6,7,Sadie Coles HQ,,,,,Riconoscimento forte,"6 collezioni museali e 7 biennali, Sadie Coles HQ; prezzo 1,65 volte la stima. Metà delle opere uniche vendute negli ultimi 3 anni è sotto 5.000 €."
+4,martin-boyce,Martin Boyce,Scottish,59,insider,80.0,rec=94;mom=65;pub=77;value=75;solid=74,3,3,3748,,92.9,1.1,2,2,Esther Schipper; Galerie Eva Presenhuber; Tanya Bonakdar Gallery,,,,,Riconoscimento forte,"Esther Schipper, Eva Presenhuber e Tanya Bonakdar; si vende il 93% dei lotti. Tutte e tre le opere uniche degli ultimi 3 anni sotto 5.000 €."
+5,michael-e-smith,Michael E. Smith,American,49,insider,78.7,rec=94;mom=65;pub=64;value=75;solid=80,3,2,3290,9775,100.0,1.2,3,3,,,,,,Riconoscimento forte,"3 collezioni museali e 3 biennali; ogni lotto offerto è stato venduto, a 1,2 volte la stima."
 6,chris-johanson,Chris Johanson,American,58,insider,84.5,rec=92;mom=55;pub=94;value=87;solid=83;net=100,9,7,1048,6387,90.3,1.5,3,2,,,,,-4.1,Accessibile e liquido,"7 opere uniche su 9 vendute sotto 5.000 € negli ultimi 3 anni, a circa 1.050 €; si vende il 90% dei lotti, a 1,5 volte la stima."
 7,jose-davila,Jose Dávila,Mexican,52,insider,84.0,rec=91;mom=99;pub=91;value=58;solid=72,3,2,4551,,90.9,1.06,3,2,Sean Kelly,,44000,josedavila,,Accessibile e liquido,"Sean Kelly; si vende il 91% dei lotti, sopra la stima. Sotto 5.000 € solo opere piccole, vicine alla soglia (circa 4.550 €)."
 8,sam-falls,Sam Falls,American,42,insider,82.3,rec=90;mom=46;pub=98;value=94;solid=60;net=100,5,3,1495,2914,73.7,0.94,3,1,Galerie Eva Presenhuber,,,,-4.6,Accessibile e liquido,"42 anni, Galerie Eva Presenhuber, 3 collezioni museali; le opere sotto 5.000 € passano intorno a 1.500 €."
@@ -13,13 +13,13 @@ rank,slug,name,nationality,age,quadrant,score_synthesis,score_parts,unique_sold_
 12,julian-hoeber,Julian Hoeber,American,52,insider,82.3,rec=85;mom=82;pub=71;value=86;solid=64;net=100,4,2,2710,3029,80.0,0.95,3,0,Blum,,,,5.8,,
 13,scott-reeder,Scott Reeder,American,56,insider,81.5,rec=80;mom=62;pub=84;value=89;solid=89;net=100,3,3,2846,2428,82.8,1.92,2,0,,,,,-14.7,,
 14,tahnee-lonsdale,Tahnee Lonsdale,British,44,hype,79.0,rec=69;mom=78;pub=95;value=86;solid=78,4,2,1616,3914,100.0,1.1,0,0,,,,,,,
-15,josephine-halvorson,Josephine Halvorson,American,45,insider,77.6,rec=77;mom=77;pub=62;value=67;solid=100;net=100,5,2,4244,12167,100.0,2.14,0,0,,,,halvorsonstudio,0.9,,
-16,whitney-bedford,Whitney Bedford,,50,hype,77.6,rec=69;mom=65;pub=88;value=89;solid=69;net=100,4,4,1907,1386,75.0,1.26,1,0,,,,,-9.4,,
-17,timur-si-qin,Timur Si-Qin,,42,insider,77.4,rec=89;mom=72;pub=68;value=77;solid=63,2,2,3037,,70.0,1.12,1,4,,,17000,timursq,,,
-18,clare-rojas,Clare Rojas,American,50,insider,77.4,rec=84;mom=41;pub=97;value=76;solid=76;net=100,3,3,2172,12891,100.0,1.02,2,1,,,,,-11.0,,
-19,takuro-kuwata-sang-tian-zhuo-lang,Takuro Kuwata 桑田卓郎,Japanese,45,hype,76.8,rec=67;mom=78;pub=93;value=69;solid=100,5,2,4788,,100.0,2.4,1,0,,,,,,,
-20,gardar-eide-einarsson,Gardar Eide Einarsson,Norwegian,50,insider,76.6,rec=93;mom=30;pub=84;value=92;solid=73,4,3,2990,2491,76.9,1.39,3,4,,,,,-9.1,,
-21,amy-cutler,Amy Cutler,American,52,insider,76.4,rec=93;mom=53;pub=81;value=68;solid=75,3,3,977,20498,85.7,1.3,8,2,,,,,-18.9,,
+15,amy-cutler,Amy Cutler,American,52,insider,78.8,rec=93;mom=53;pub=81;value=68;solid=75;mus=100,3,3,977,20498,85.7,1.3,8,2,,,,,-18.9,,
+16,josephine-halvorson,Josephine Halvorson,American,45,insider,77.6,rec=77;mom=77;pub=62;value=67;solid=100;net=100,5,2,4244,12167,100.0,2.14,0,0,,,,halvorsonstudio,0.9,,
+17,whitney-bedford,Whitney Bedford,,50,hype,77.6,rec=69;mom=65;pub=88;value=89;solid=69;net=100,4,4,1907,1386,75.0,1.26,1,0,,,,,-9.4,,
+18,timur-si-qin,Timur Si-Qin,,42,insider,77.4,rec=89;mom=72;pub=68;value=77;solid=63,2,2,3037,,70.0,1.12,1,4,,,17000,timursq,,,
+19,clare-rojas,Clare Rojas,American,50,insider,77.4,rec=84;mom=41;pub=97;value=76;solid=76;net=100,3,3,2172,12891,100.0,1.02,2,1,,,,,-11.0,,
+20,takuro-kuwata-sang-tian-zhuo-lang,Takuro Kuwata 桑田卓郎,Japanese,45,hype,76.8,rec=67;mom=78;pub=93;value=69;solid=100,5,2,4788,,100.0,2.4,1,0,,,,,,,
+21,gardar-eide-einarsson,Gardar Eide Einarsson,Norwegian,50,insider,76.6,rec=93;mom=30;pub=84;value=92;solid=73,4,3,2990,2491,76.9,1.39,3,4,,,,,-9.1,,
 22,kris-martin,Kris Martin,Belgian,54,insider,76.1,rec=92;mom=53;pub=82;value=75;solid=60,2,2,2979,12199,75.0,0.9,1,2,,,,,,,
 23,phillip-allen,Phillip Allen,British,59,insider,76.1,rec=82;mom=70;pub=41;value=80;solid=85;net=100,3,3,881,1954,86.7,1.65,1,0,,,5277,philallen33,-14.0,,
 24,conrad-shawcross,Conrad Shawcross,British,49,insider,75.7,rec=81;mom=51;pub=82;value=88;solid=71,9,3,1125,2868,82.6,1.19,0,1,Victoria Miro,,,conradshawcross,0.4,,

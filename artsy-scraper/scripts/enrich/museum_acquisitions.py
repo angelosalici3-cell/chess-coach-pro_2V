@@ -1,0 +1,94 @@
+"""Museum acquisitions per artist from museums' open collection data (CC0).
+
+Usage: python3 museum_acquisitions.py museums_dir out.csv artists.csv [artists2.csv ...]
+museums_dir holds the files as published by the museums on GitHub:
+  moma_artworks.csv     MuseumofModernArt/collection  Artworks.csv  (DateAcquired, ConstituentID, BeginDate)
+  whitney_artworks.csv  whitneymuseum/open-access     artworks.csv  (accession_number starts with the year)
+  whitney_artists.csv   whitneymuseum/open-access     artists.csv   (begin_date)
+  met_objects.csv       metmuseum/openaccess          MetObjects.csv (AccessionYear, Artist Display Name, Artist Begin Date)
+artists.csv: any CSV with slug, name and birthday (or birth_year) columns (artist_matrix_v7.csv, recuperati signals).
+
+Matching: accent- and punctuation-free full name; when both sides have a birth year they must be within 1 year.
+A name shared by several artists with no birth year to tell them apart is skipped.
+Output per slug: acq_total, acq_5y (works acquired 2021 or later), acq_events_5y (distinct museum-year pairs since 2021), museums_5y, last_acq_year, acq_by_museum (e.g. MoMA:3;Whitney:1).
+"""
+import collections, csv, re, sys, unicodedata
+
+csv.field_size_limit(10 ** 8)
+MUS, OUT = sys.argv[1:3]
+SINCE = 2021
+
+
+def norm(s):
+    s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower()
+    return " ".join(re.sub(r"[^a-z0-9 ]", " ", s).split())
+
+
+def year(s):
+    m = re.search(r"(1[89]\d\d|20[0-2]\d)", s or "")
+    return int(m.group(1)) if m else None
+
+
+idx = collections.defaultdict(list)  # name -> [(slug, birth)]
+for path in sys.argv[3:]:
+    for r in csv.DictReader(open(path, encoding="utf-8")):
+        b = year(r.get("birthday") or r.get("birth_year") or "")
+        if r.get("slug") and r.get("name") and all(s != r["slug"] for s, _ in idx[norm(r["name"])]):
+            idx[norm(r["name"])].append((r["slug"], b))
+
+
+SKIP = re.compile(r"^(unknown|anonymous|unidentified|various|artist unknown)")
+
+
+def match(name, birth):
+    if not norm(name) or SKIP.match(norm(name)):
+        return None
+    c = idx.get(norm(name)) or []
+    if birth:
+        c2 = [s for s, b in c if b is None or abs(b - birth) <= 1]
+        exact = [s for s, b in c if b is not None and abs(b - birth) <= 1]
+        c = exact if len(exact) == 1 else c2
+    else:
+        c = [s for s, _ in c]
+    return c[0] if len(c) == 1 else None
+
+
+acq = collections.defaultdict(list)  # slug -> [(museum, year)]
+# MoMA: one row per work; several artists are comma-separated, with parallel BeginDate "(1941) (1950)"
+for r in csv.DictReader(open(f"{MUS}/moma_artworks.csv", encoding="utf-8-sig")):
+    y = year(r["DateAcquired"])
+    names = [x.strip() for x in (r["Artist"] or "").split(",")]
+    births = re.findall(r"\((\d{4})\)", r["BeginDate"] or "")
+    for i, n in enumerate(names):
+        s = match(n, int(births[i]) if i < len(births) and births[i] != "0000" else None)
+        if s:
+            acq[s].append(("MoMA", y))
+wb = {r["id"]: year(r["begin_date"]) for r in csv.DictReader(open(f"{MUS}/whitney_artists.csv", encoding="utf-8"))}
+for r in csv.DictReader(open(f"{MUS}/whitney_artworks.csv", encoding="utf-8")):
+    y = year(r["accession_number"][:4])
+    ids = [x.strip() for x in (r["artist_ids"] or "").split(",")]
+    names = [x.strip() for x in (r["artists"] or "").split(",")] if len(ids) > 1 else [r["artists"]]
+    for i, n in enumerate(names):
+        s = match(n, wb.get(ids[i]) if i < len(ids) else None)
+        if s:
+            acq[s].append(("Whitney", y))
+for r in csv.DictReader(open(f"{MUS}/met_objects.csv", encoding="utf-8-sig")):
+    if r["Department"] not in ("Modern and Contemporary Art", "Photographs", "Drawings and Prints"):
+        continue
+    y = year(r["AccessionYear"])
+    names = (r["Artist Display Name"] or "").split("|"); births = (r["Artist Begin Date"] or "").split("|")
+    for i, n in enumerate(names):
+        s = match(n, year(births[i]) if i < len(births) else None)
+        if s:
+            acq[s].append(("Met", y))
+rows = []
+for s, L in acq.items():
+    recent = [m for m, y in L if y and y >= SINCE]
+    c = collections.Counter(m for m, _ in L)
+    events = {(m, y) for m, y in L if y and y >= SINCE}  # one gift of 100 photos counts once
+    rows.append({"slug": s, "acq_total": len(L), "acq_5y": len(recent), "acq_events_5y": len(events), "museums_5y": len(set(recent)),
+                 "last_acq_year": max((y for _, y in L if y), default=""),
+                 "acq_by_museum": ";".join(f"{m}:{n}" for m, n in c.most_common())})
+rows.sort(key=lambda r: (-r["acq_5y"], -r["acq_total"]))
+w = csv.DictWriter(open(OUT, "w", newline="", encoding="utf-8"), fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)
+print(len(rows), "artists with acquisitions;", sum(1 for r in rows if r["acq_5y"]), "acquired since", SINCE)

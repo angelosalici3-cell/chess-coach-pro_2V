@@ -292,7 +292,11 @@ for r in rows:
 
 # synthesis score (living, not flagged deceased)
 raw_pct = pct(sorted(float(r["median_usd_10y"]) for r in rows if r["median_usd_10y"] != "" and int(r["lots_sold_10y"] or 0) >= 3))
-W = {"rec": .315, "mom": .18, "pub": .135, "value": .18, "solid": .09, "net": .10}
+W = {"rec": .315, "mom": .18, "pub": .135, "value": .18, "solid": .09, "net": .10, "mus": .10}
+MUSA = {}
+_musf = os.path.join(DATA, "radar", "musei", "acquisizioni.csv")
+if os.path.exists(_musf):  # works acquired since 2021 by MoMA, Whitney or the Met (open collection data)
+    MUSA = {r["slug"]: r for r in csv.DictReader(open(_musf, encoding="utf-8"))}
 NET = {}
 _netf = os.path.join(DATA, "radar", "network_full", "artist_network.csv")
 if os.path.exists(_netf):  # venues with a track record of early bets (2015-2022) that showed the artist in 2023-2026
@@ -314,6 +318,9 @@ for r in rows:
     r["net_recent_shows"] = nt.get("net_recent_shows", ""); r["net_partners"] = nt.get("net_partners", "")
     k = int(nt.get("net_track_venues") or 0)
     parts["net"] = 100 if k else None  # bonus only: never lowers a score; no exposure = component left out
+    ma = MUSA.get(r["slug"]) or {}
+    r["museum_acq_5y"] = ma.get("acq_5y", ""); r["museum_acq_by"] = ma.get("acq_by_museum", ""); r["museum_last_acq"] = ma.get("last_acq_year", "")
+    parts["mus"] = 100 if int(ma.get("acq_5y") or 0) > 0 else None  # bonus only, like net: a recent museum acquisition
     have = {k: v for k, v in parts.items() if v is not None}
     wsum = sum(W[k] for k in have)
     r["score_synthesis"] = round(sum(W[k] * v for k, v in have.items()) / wsum, 1) if wsum >= .6 else ""
