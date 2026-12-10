@@ -7,7 +7,8 @@ Sources:
   smk   SMK, Statens Museum for Kunst, Copenhagen (open API, CC0): works with an acquisition date >= since.
   jps   Japan Search (jpsearch.go.jp), database "syozo": the National Museums of Art of Japan (MOMAT Tokyo,
         Kyoto, Osaka, Western Art, Crafts, ...). Fields used: 6 museum (English), 10 artist (English, "NAME, Given (1929 - )"),
-        18 birth year, 34 acquisition year, 36 acquisition method (English). All records are read, rows before `since` dropped.
+        18 birth year, 34 acquisition year, 36 acquisition method (English). One keyword query per artist name
+        (--artists CSV files); all hits are kept, matching is done by museum_acquisitions.py.
 Output columns: museum, name, birth_year, acq_year, title, object_id
 Read by museum_acquisitions.py (files named extra_*.csv in the museums directory).
 """
@@ -90,30 +91,28 @@ def smk(since):
     return out
 
 
-def jps(since):
-    out, start, size = [], 0, 500
-    while True:
-        d = get("https://jpsearch.go.jp/api/item/search/jps-cross", params={"f-db": "syozo", "size": size, "from": start})
-        items = d.get("list") or []
-        for it in items:
-            y = year(it.get("syozo-34-s"))
-            if not y or y < since:
-                continue
+def jps(since, artists=None):
+    """One keyword search per artist (the API pages only through the first ~1,500 hits of a query)."""
+    out, names = [], []
+    for path in artists or []:
+        names += [r["name"] for r in csv.DictReader(open(path, encoding="utf-8")) if r.get("name")]
+    names = sorted(set(names))
+    for k, nm in enumerate(names):
+        d = get("https://jpsearch.go.jp/api/item/search/jps-cross", params={"f-db": "syozo", "size": 100, "keyword": nm})
+        for it in d.get("list") or []:
             raw = it.get("syozo-10-s") or it.get("syozo-9-s") or ""
-            nm = re.sub(r"\s*\(.*$", "", raw).strip()
-            if "," in nm:  # "KUSAMA, Yayoi" -> "Yayoi Kusama"
-                last, first = [x.strip() for x in nm.split(",", 1)]
-                nm = f"{first} {last.title()}"
-            out.append({"museum": it.get("syozo-6-s") or it.get("syozo-5-s") or "", "name": nm,
-                        "birth_year": year(it.get("syozo-18-s")) or year(raw) or "", "acq_year": y,
+            en = re.sub(r"\s*\(.*$", "", raw).strip()
+            if "," in en:  # "KUSAMA, Yayoi" -> "Yayoi Kusama"
+                last, first = [x.strip() for x in en.split(",", 1)]
+                en = f"{first} {last.title()}"
+            y = year(it.get("syozo-34-s"))
+            out.append({"museum": it.get("syozo-6-s") or it.get("syozo-5-s") or "", "name": en,
+                        "birth_year": year(it.get("syozo-18-s")) or year(raw) or "", "acq_year": y or "",
                         "title": ((it.get("syozo-21-s") or it.get("syozo-20-s") or "") + (f" [{it.get('syozo-36-s')}]" if it.get("syozo-36-s") else ""))[:120],
                         "object_id": it.get("id")})
-        start += size
-        if start % 5000 == 0:
-            print(f"  JPS {start}/{d.get('hit')}", flush=True)
-        if not items or start >= (d.get("hit") or 0):
-            break
-        time.sleep(1)
+        if k % 250 == 0:
+            print(f"  JPS {k}/{len(names)} artists, {len(out)} records", flush=True)
+        time.sleep(0.5)
     return out
 
 
@@ -122,8 +121,9 @@ if __name__ == "__main__":
     ap.add_argument("source", choices=["aic", "smk", "jps"])
     ap.add_argument("out")
     ap.add_argument("--since", type=int, default=2015)
+    ap.add_argument("--artists", action="append", default=[], help="jps: CSV files with a name column")
     a = ap.parse_args()
-    rows = {"aic": aic, "smk": smk, "jps": jps}[a.source](a.since)
+    rows = jps(a.since, a.artists) if a.source == "jps" else {"aic": aic, "smk": smk}[a.source](a.since)
     with open(a.out, "w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=["museum", "name", "birth_year", "acq_year", "title", "object_id"]); w.writeheader(); w.writerows(rows)
     print(len(rows), "rows")

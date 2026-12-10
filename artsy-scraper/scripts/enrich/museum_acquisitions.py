@@ -10,8 +10,10 @@ museums_dir holds the files as published by the museums on GitHub:
                         NationalGalleryOfArt/opendata data/*.csv (accessionnum starts with the year; role type "artist")
   cma_data.csv          ClevelandMuseumArt/openaccess data.csv (accession_number starts with the year;
                         creators like "Amy Arbus (American, b. 1954), photographer")
+extra_*.csv files (museum_fetch.py: Art Institute of Chicago, National Museums of Art of Japan via Japan Search;
+tfam_extra.py: Taipei Fine Arts Museum) add more museums in a common format.
 If wikidata_collezioni.csv (wikidata_collections.py) sits next to out.csv, its dated museum acquisitions
-(collection statements with a start time) are added too, except for the five museums above (already counted).
+(collection statements with a start time) are added too, except for the five museums above (already counted), nor for the museums in the extra files.
 artists.csv: any CSV with slug, name and birthday (or birth_year) columns (artist_matrix_v7.csv, recuperati signals).
 
 Matching: accent- and punctuation-free full name; when both sides have a birth year they must be within 1 year.
@@ -108,10 +110,22 @@ for r in csv.DictReader(open(f"{MUS}/cma_data.csv", encoding="utf-8-sig")):
         s = match(m.group(1), int(b.group(1)) if b else None)
         if s:
             acq[s].append(("Cleveland", y))
+# extra_*.csv from museum_fetch.py / tfam_extra.py: museum, name, birth_year, acq_year, title, object_id
+import glob, os
+seen_obj = set()
+for f in sorted(glob.glob(f"{MUS}/extra_*.csv")):
+    for r in csv.DictReader(open(f, encoding="utf-8")):
+        key = (r["museum"], r["object_id"], r["name"])
+        if key in seen_obj:  # the same work can come back from several keyword searches
+            continue
+        seen_obj.add(key)
+        s = match(r["name"], int(r["birth_year"]) if str(r["birth_year"]).isdigit() else None)
+        if s:
+            acq[s].append((r["museum"].replace(",", " "), int(r["acq_year"]) if str(r["acq_year"]).isdigit() else None))
 # Wikidata: dated acquisitions by other museums worldwide
-import os
 _wd = os.path.join(os.path.dirname(os.path.abspath(OUT)), "wikidata_collezioni.csv")
-SEEN = re.compile(r"museum of modern art|whitney|metropolitan museum|national gallery of art|cleveland museum", re.I)
+SEEN = re.compile(r"museum of modern art|whitney|metropolitan museum|national gallery of art|cleveland museum|art institute of chicago|"
+                  r"national museum of (modern |western )?art|national crafts museum|taipei fine arts", re.I)
 if os.path.exists(_wd):
     for r in csv.DictReader(open(_wd, encoding="utf-8")):
         for x in filter(None, (r["wd_acq"] or "").split(";")):

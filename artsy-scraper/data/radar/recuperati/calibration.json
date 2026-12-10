@@ -4,5 +4,5 @@
  "watch": 516,
  "watch_score_ge_60": 219,
  "calibration_artists": 2653,
- "spearman_reduced_vs_synthesis": 0.791
+ "spearman_reduced_vs_synthesis": 0.793
 }
