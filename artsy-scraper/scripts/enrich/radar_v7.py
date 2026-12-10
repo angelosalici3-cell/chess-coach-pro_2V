@@ -295,8 +295,12 @@ raw_pct = pct(sorted(float(r["median_usd_10y"]) for r in rows if r["median_usd_1
 W = {"rec": .315, "mom": .18, "pub": .135, "value": .18, "solid": .09, "net": .10, "mus": .10}
 MUSA = {}
 _musf = os.path.join(DATA, "radar", "musei", "acquisizioni.csv")
-if os.path.exists(_musf):  # works acquired since 2021 by MoMA, Whitney or the Met (open collection data)
+if os.path.exists(_musf):  # works acquired since 2021: MoMA, Whitney, Met, NGA Washington, Cleveland (open data) + dated Wikidata acquisitions
     MUSA = {r["slug"]: r for r in csv.DictReader(open(_musf, encoding="utf-8"))}
+WDM = {}
+_wdf = os.path.join(DATA, "radar", "musei", "wikidata_collezioni.csv")
+if os.path.exists(_wdf):  # museums holding works by the artist according to Wikidata (information only, not scored)
+    WDM = {r["slug"]: r for r in csv.DictReader(open(_wdf, encoding="utf-8"))}
 NET = {}
 _netf = os.path.join(DATA, "radar", "network_full", "artist_network.csv")
 if os.path.exists(_netf):  # venues with a track record of early bets (2015-2022) that showed the artist in 2023-2026
@@ -320,6 +324,8 @@ for r in rows:
     parts["net"] = 100 if k else None  # bonus only: never lowers a score; no exposure = component left out
     ma = MUSA.get(r["slug"]) or {}
     r["museum_acq_5y"] = ma.get("acq_5y", ""); r["museum_acq_by"] = ma.get("acq_by_museum", ""); r["museum_last_acq"] = ma.get("last_acq_year", "")
+    wd = WDM.get(r["slug"]) or {}
+    r["wd_museums"] = wd.get("wd_museums", ""); r["wd_museum_names"] = wd.get("wd_museum_names", "")
     parts["mus"] = 100 if int(ma.get("acq_5y") or 0) > 0 else None  # bonus only, like net: a recent museum acquisition
     have = {k: v for k, v in parts.items() if v is not None}
     wsum = sum(W[k] for k in have)

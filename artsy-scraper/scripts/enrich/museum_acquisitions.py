@@ -6,6 +6,12 @@ museums_dir holds the files as published by the museums on GitHub:
   whitney_artworks.csv  whitneymuseum/open-access     artworks.csv  (accession_number starts with the year)
   whitney_artists.csv   whitneymuseum/open-access     artists.csv   (begin_date)
   met_objects.csv       metmuseum/openaccess          MetObjects.csv (AccessionYear, Artist Display Name, Artist Begin Date)
+  nga_objects.csv, nga_constituents.csv, nga_objects_constituents.csv
+                        NationalGalleryOfArt/opendata data/*.csv (accessionnum starts with the year; role type "artist")
+  cma_data.csv          ClevelandMuseumArt/openaccess data.csv (accession_number starts with the year;
+                        creators like "Amy Arbus (American, b. 1954), photographer")
+If wikidata_collezioni.csv (wikidata_collections.py) sits next to out.csv, its dated museum acquisitions
+(collection statements with a start time) are added too, except for the five museums above (already counted).
 artists.csv: any CSV with slug, name and birthday (or birth_year) columns (artist_matrix_v7.csv, recuperati signals).
 
 Matching: accent- and punctuation-free full name; when both sides have a birth year they must be within 1 year.
@@ -81,6 +87,37 @@ for r in csv.DictReader(open(f"{MUS}/met_objects.csv", encoding="utf-8-sig")):
         s = match(n, year(births[i]) if i < len(births) else None)
         if s:
             acq[s].append(("Met", y))
+# National Gallery of Art, Washington
+nga_c = {r["constituentid"]: (r["forwarddisplayname"], year(r["beginyear"])) for r in csv.DictReader(open(f"{MUS}/nga_constituents.csv", encoding="utf-8"))}
+nga_y = {r["objectid"]: year(r["accessionnum"][:4]) for r in csv.DictReader(open(f"{MUS}/nga_objects.csv", encoding="utf-8"))}
+for r in csv.DictReader(open(f"{MUS}/nga_objects_constituents.csv", encoding="utf-8")):
+    if r["roletype"] != "artist" or r["constituentid"] not in nga_c:
+        continue
+    n, b = nga_c[r["constituentid"]]
+    s = match(n, b)
+    if s:
+        acq[s].append(("NGA Washington", nga_y.get(r["objectid"])))
+# Cleveland Museum of Art
+for r in csv.DictReader(open(f"{MUS}/cma_data.csv", encoding="utf-8-sig")):
+    y = year(r["accession_number"][:4])
+    for c in re.split(r";\s*|\n", r["creators"] or ""):
+        m = re.match(r"\s*([^(]+?)\s*\(([^)]*)\)", c)
+        if not m:
+            continue
+        b = re.search(r"(?:b\.\s*|^|\s)(1[89]\d\d|20[0-2]\d)", m.group(2))
+        s = match(m.group(1), int(b.group(1)) if b else None)
+        if s:
+            acq[s].append(("Cleveland", y))
+# Wikidata: dated acquisitions by other museums worldwide
+import os
+_wd = os.path.join(os.path.dirname(os.path.abspath(OUT)), "wikidata_collezioni.csv")
+SEEN = re.compile(r"museum of modern art|whitney|metropolitan museum|national gallery of art|cleveland museum", re.I)
+if os.path.exists(_wd):
+    for r in csv.DictReader(open(_wd, encoding="utf-8")):
+        for x in filter(None, (r["wd_acq"] or "").split(";")):
+            m, _, y = x.rpartition(":")
+            if m and y.isdigit() and not SEEN.search(m):
+                acq[r["slug"]].append((m.replace(",", " "), int(y)))
 rows = []
 for s, L in acq.items():
     recent = [m for m, y in L if y and y >= SINCE]
