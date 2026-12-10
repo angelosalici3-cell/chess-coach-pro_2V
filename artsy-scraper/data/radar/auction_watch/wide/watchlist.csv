@@ -6,7 +6,7 @@ ayan-farah,Ayan Farah,scelti,71.0,emerging
 neil-beloufa,Neïl Beloufa,scelti,83.7,insider
 daniel-steegmann-mangrane,Daniel Steegmann Mangrané,scelti,78.0,insider
 erika-verzutti,Erika Verzutti,scelti,78.2,insider
-jennifer-tee,Jennifer Tee,scelti,80.9,insider
+jennifer-tee,Jennifer Tee,scelti,83.2,insider
 naufus-ramirez-figueroa,Naufus Ramírez-Figueroa,scelti,76.9,insider
 jose-davila,Jose Dávila,scelti,84.0,insider
 matthew-monahan,Matthew Monahan,scelti,74.9,insider
@@ -88,6 +88,7 @@ louisa-gagliardi,Louisa Gagliardi,candidati,71.4,hype
 brian-calvin,Brian Calvin,candidati,71.3,hype
 devin-troy-strother,Devin Troy Strother,candidati,71.3,emerging
 tim-gardner,Tim Gardner,candidati,70.9,insider
+alteronce-gumby,Alteronce Gumby,candidati,70.9,hype
 evan-nesbit,Evan Nesbit,candidati,70.9,emerging
 tomoko-nagai,Tomoko Nagai,candidati,70.9,hype
 vanessa-german,vanessa german,candidati,70.7,insider
@@ -101,7 +102,6 @@ corydon-cowansage,Corydon Cowansage,candidati,69.1,emerging
 grace-weaver,Grace Weaver,candidati,68.3,hype
 chloe-piene,Chloe Piene,candidati,68.0,insider
 emily-sundblad,Emily Sundblad,candidati,67.7,insider
-alteronce-gumby,Alteronce Gumby,candidati,67.7,hype
 ryan-mosley,Ryan Mosley,candidati,67.6,emerging
 igor-moritz,Igor Moritz,candidati,67.1,emerging
 jorge-queiroz,Jorge Queiroz,candidati,67.0,emerging
@@ -210,18 +210,18 @@ fika-leon,Fika Leon,candidati,31.5,hype
 azusa-nozawa,Azusa Nozawa,candidati,28.5,emerging
 bruce-nauman,Bruce Nauman,allargata,81.2,established
 paul-chan,Paul Chan,allargata,77.6,insider
-rachel-whiteread,Rachel Whiteread,allargata,75.4,established
+rachel-whiteread,Rachel Whiteread,allargata,77.8,established
 doug-aitken,Doug Aitken,allargata,78.8,established
 tacita-dean,Tacita Dean,allargata,79.3,established
 steve-mcqueen,Steve McQueen,allargata,87.6,established
 mark-leckey,Mark Leckey,allargata,83.3,insider
 joan-jonas,Joan Jonas,allargata,88.2,established
 anri-sala,Anri Sala,allargata,82.7,established
-ai-weiwei,Ai Weiwei,allargata,85.7,established
+ai-weiwei,Ai Weiwei,allargata,87.0,established
 mona-hatoum,Mona Hatoum,allargata,84.2,established
 maurizio-cattelan,Maurizio Cattelan,allargata,81.1,established
 peter-doig,Peter Doig,allargata,84.8,established
-damian-ortega,Damián Ortega,allargata,85.9,insider
+damian-ortega,Damián Ortega,allargata,87.2,insider
 philippe-parreno,Philippe Parreno,allargata,77.5,established
 pipilotti-rist,Pipilotti Rist,allargata,89.0,insider
 rodney-graham,Rodney Graham,allargata,75.8,insider
@@ -232,7 +232,7 @@ matt-mullican,Matt Mullican,allargata,88.8,insider
 rachel-harrison,Rachel Harrison,allargata,86.1,established
 jorge-pardo,Jorge Pardo,allargata,86.0,insider
 sophie-calle,Sophie Calle,allargata,87.5,established
-catherine-opie,Catherine Opie,allargata,82.1,established
+catherine-opie,Catherine Opie,allargata,83.9,established
 carsten-holler,Carsten Höller,allargata,80.0,established
 rineke-dijkstra,Rineke Dijkstra,allargata,83.6,established
 martin-puryear,Martin Puryear,allargata,87.5,established
@@ -250,7 +250,7 @@ taryn-simon,Taryn Simon,allargata,90.2,established
 ryan-gander,Ryan Gander,allargata,91.9,established
 stan-douglas,Stan Douglas,allargata,84.3,insider
 katharina-fritsch,Katharina Fritsch,allargata,82.8,established
-mark-dion,Mark Dion,allargata,78.5,insider
+mark-dion,Mark Dion,allargata,80.6,insider
 rivane-neuenschwander,Rivane Neuenschwander,allargata,75.5,insider
 sharon-lockhart,Sharon Lockhart,allargata,80.8,insider
 carlos-amorales,Carlos Amorales,allargata,81.8,insider
@@ -258,7 +258,7 @@ allen-ruppersberg,Allen Ruppersberg,allargata,79.9,insider
 john-bock,John Bock,allargata,82.2,insider
 goshka-macuga,Goshka Macuga,allargata,76.7,insider
 jim-dine,Jim Dine,allargata,83.3,established
-pat-steir,Pat Steir,allargata,75.8,established
+pat-steir,Pat Steir,allargata,78.2,established
 arnulf-rainer,Arnulf Rainer,allargata,82.1,established
 hans-haacke,Hans Haacke,allargata,79.8,insider
 pope-dot-l,Pope.L,allargata,82.0,established
@@ -276,17 +276,17 @@ michael-heizer,Michael Heizer,allargata,81.3,insider
 andrea-zittel,Andrea Zittel,allargata,80.8,insider
 reinhard-mucha,Reinhard Mucha,allargata,78.3,insider
 emily-jacir,Emily Jacir,allargata,76.6,insider
-laurie-simmons,Laurie Simmons,allargata,86.7,established
+laurie-simmons,Laurie Simmons,allargata,88.1,established
 dawoud-bey,Dawoud Bey,allargata,84.7,established
 yto-barrada,Yto Barrada,allargata,86.2,insider
 jessica-stockholder,Jessica Stockholder,allargata,73.9,insider
 abraham-cruzvillegas,Abraham Cruzvillegas,allargata,76.5,insider
 stephen-prina,Stephen Prina,allargata,78.9,insider
 david-shrigley,David Shrigley,allargata,88.1,established
-hank-willis-thomas,Hank Willis Thomas,allargata,87.9,established
+hank-willis-thomas,Hank Willis Thomas,allargata,89.0,established
 terence-koh,Terence Koh,allargata,83.1,insider
 lynn-hershman-leeson,Lynn Hershman Leeson,allargata,80.6,insider
-ann-hamilton,Ann Hamilton,allargata,77.5,insider
+ann-hamilton,Ann Hamilton,allargata,79.7,insider
 oscar-tuazon,Oscar Tuazon,allargata,77.2,insider
 thomas-bayrle,Thomas Bayrle,allargata,75.2,established
 dayanita-singh,Dayanita Singh,allargata,84.1,insider
@@ -295,7 +295,7 @@ andreas-slominski,Andreas Slominski,allargata,69.3,insider
 jim-shaw,Jim Shaw,allargata,80.8,established
 pae-white,Pae White,allargata,78.8,insider
 boris-mikhailov,Boris Mikhailov,allargata,86.4,insider
-william-wegman,William Wegman,allargata,85.3,established
+william-wegman,William Wegman,allargata,86.8,established
 candice-breitz,Candice Breitz,allargata,78.3,insider
 manfred-pernice,Manfred Pernice,allargata,72.3,insider
 judy-chicago,Judy Chicago,allargata,83.2,established
@@ -331,7 +331,7 @@ elad-lassry,Elad Lassry,allargata,81.6,established
 michal-rovner,Michal Rovner,allargata,83.3,established
 shilpa-gupta,Shilpa Gupta,allargata,80.6,established
 alice-aycock,Alice Aycock,allargata,79.0,insider
-jonathan-borofsky,Jonathan Borofsky,allargata,84.0,established
+jonathan-borofsky,Jonathan Borofsky,allargata,85.6,established
 mircea-cantor,Mircea Cantor,allargata,75.8,insider
 yutaka-sone,Yutaka Sone,allargata,79.6,insider
 miguel-angel-rios,Miguel Angel Ríos,allargata,63.3,insider
@@ -356,7 +356,7 @@ pablo-bronstein-b-1977,Pablo Bronstein (b. 1977),allargata,78.6,insider
 john-ahearn,John Ahearn,allargata,82.4,insider
 anna-boghiguian,Anna Boghiguian,allargata,80.4,established
 daido-moriyama,Daido Moriyama,allargata,86.9,established
-darren-almond,Darren Almond,allargata,87.8,established
+darren-almond,Darren Almond,allargata,88.9,established
 vanessa-beecroft,Vanessa Beecroft,allargata,88.0,insider
 carroll-dunham,Carroll Dunham,allargata,82.7,established
 kendell-geers,Kendell Geers,allargata,81.5,insider
@@ -366,12 +366,12 @@ michelle-stuart,Michelle Stuart,allargata,70.6,insider
 nedko-solakov,Nedko Solakov,allargata,78.7,insider
 amelie-von-wulffen,Amelie von Wulffen,allargata,74.2,insider
 richard-misrach,Richard Misrach,allargata,85.4,established
-andy-goldsworthy-2,Andy Goldsworthy,allargata,83.4,insider
+andy-goldsworthy-2,Andy Goldsworthy,allargata,85.0,insider
 james-welling,James Welling,allargata,83.2,established
 roe-ethridge,Roe Ethridge,allargata,85.0,established
 yasumasa-morimura-sen-cun-tai-chang,Yasumasa Morimura 森村 泰昌,allargata,83.3,established
 marta-minujin,Marta Minujín,allargata,79.7,insider
-robert-kushner,Robert Kushner,allargata,85.9,insider
+robert-kushner,Robert Kushner,allargata,87.2,insider
 alex-hubbard,Alex Hubbard,allargata,79.6,established
 carsten-nicolai,Carsten Nicolai,allargata,85.5,insider
 santiago-sierra,Santiago Sierra,allargata,74.6,insider
@@ -398,7 +398,7 @@ beverly-semmes,Beverly Semmes,allargata,77.3,insider
 annette-lemieux,Annette Lemieux,allargata,68.5,insider
 peter-coffin,Peter Coffin,allargata,67.9,insider
 nobuyoshi-araki,Nobuyoshi Araki,allargata,88.7,established
-alec-soth,Alec Soth,allargata,83.0,established
+alec-soth,Alec Soth,allargata,84.7,established
 frank-gehry,Frank Gehry,allargata,79.5,insider
 pierre-alechinsky,Pierre Alechinsky,allargata,79.6,established
 john-stezaker,John Stezaker,allargata,78.4,established
@@ -427,12 +427,12 @@ david-medalla,David Medalla,allargata,77.4,insider
 paul-mpagi-sepuya,Paul Mpagi Sepuya,allargata,76.0,established
 paul-graham,Paul Graham,allargata,86.9,insider
 alison-saar,Alison Saar,allargata,89.7,established
-roxy-paine,Roxy Paine,allargata,77.3,insider
+roxy-paine,Roxy Paine,allargata,79.6,insider
 kemang-wa-lehulere,Kemang Wa Lehulere,allargata,79.0,insider
 josephine-meckseper,Josephine Meckseper,allargata,81.5,insider
 jessica-jackson-hutchins,Jessica Jackson Hutchins,allargata,79.6,insider
 cameron-jamie,Cameron Jamie,allargata,79.0,insider
-robert-moskowitz,Robert Moskowitz,allargata,72.2,insider
+robert-moskowitz,Robert Moskowitz,allargata,75.0,insider
 roger-ballen,Roger Ballen,allargata,75.4,established
 sandro-chia,Sandro Chia,allargata,79.6,established
 olaf-breuning,Olaf Breuning,allargata,84.2,insider
@@ -444,15 +444,15 @@ zwelethu-mthethwa,Zwelethu Mthethwa,allargata,75.7,insider
 michael-craig-martin,Michael Craig-Martin,allargata,79.0,established
 marcel-dzama,Marcel Dzama,allargata,85.1,established
 joel-meyerowitz,Joel Meyerowitz,allargata,86.0,established
-judy-pfaff,Judy Pfaff,allargata,90.7,established
+judy-pfaff,Judy Pfaff,allargata,91.5,established
 joel-peter-witkin,Joel-Peter Witkin,allargata,78.0,established
 erro,Erró,allargata,79.0,established
 iran-do-espirito-santo,Iran do Espírito Santo,allargata,83.7,insider
-gladys-nilsson,Gladys Nilsson,allargata,82.4,established
+gladys-nilsson,Gladys Nilsson,allargata,84.2,established
 emmet-gowin,Emmet Gowin,allargata,80.1,insider
 troy-brauntuch,Troy Brauntuch,allargata,81.0,insider
 kathryn-andrews,Kathryn Andrews,allargata,76.5,insider
-nikki-s-lee,Nikki S. Lee,allargata,85.8,insider
+nikki-s-lee,Nikki S. Lee,allargata,87.2,insider
 eva-rothschild,Eva Rothschild,allargata,77.1,insider
 richard-hawkins,Richard Hawkins,allargata,79.6,established
 john-gerrard,John Gerrard,allargata,71.1,insider
@@ -475,7 +475,7 @@ uta-barth,Uta Barth,allargata,78.7,insider
 red-grooms,Red Grooms,allargata,82.3,established
 glenn-kaino,Glenn Kaino,allargata,79.3,insider
 horst-antes,Horst Antes,allargata,71.9,established
-rafael-ferrer,Rafael Ferrer,allargata,77.1,insider
+rafael-ferrer,Rafael Ferrer,allargata,79.4,insider
 koki-tanaka,Koki Tanaka,allargata,70.5,insider
 beat-streuli,Beat Streuli,allargata,61.8,insider
 donald-sultan,Donald Sultan,allargata,84.0,established
@@ -484,7 +484,7 @@ james-casebere,James Casebere,allargata,80.1,established
 bill-jensen,Bill Jensen,allargata,86.7,insider
 thomas-zipp,Thomas Zipp,allargata,80.8,established
 collier-schorr,Collier Schorr,allargata,81.3,insider
-nicholas-nixon,Nicholas Nixon,allargata,81.0,insider
+nicholas-nixon,Nicholas Nixon,allargata,82.9,insider
 annette-kelm,Annette Kelm,allargata,77.7,insider
 katja-novitskova,Katja Novitskova,allargata,77.7,insider
 julian-rosefeldt,Julian Rosefeldt,allargata,73.1,insider
@@ -496,7 +496,7 @@ kim-jones,Kim Jones,allargata,61.3,insider
 robert-mangold-b-1937,Robert Mangold (b. 1937),allargata,77.8,established
 inka-essenhigh,Inka Essenhigh,allargata,84.4,insider
 kishio-suga,Kishio Suga,allargata,79.4,insider
-jan-fabre,Jan Fabre,allargata,78.1,insider
+jan-fabre,Jan Fabre,allargata,80.1,insider
 doug-and-mike-starn,Doug & Mike Starn,allargata,79.7,established
 tadashi-kawamata,Tadashi Kawamata,allargata,82.3,insider
 sonia-boyce,Sonia Boyce,allargata,81.0,established
@@ -505,14 +505,14 @@ waltercio-caldas,Waltercio Caldas,allargata,78.3,insider
 petah-coyne,Petah Coyne,allargata,72.8,insider
 silke-otto-knapp,Silke Otto-Knapp,allargata,77.3,insider
 ricky-swallow,Ricky Swallow,allargata,72.6,insider
-kcho-1,Kcho,allargata,72.2,insider
+kcho-1,Kcho,allargata,74.9,insider
 larry-johnson,Larry Johnson,allargata,75.0,insider
 eve-sussman,Eve Sussman,allargata,66.9,insider
-robert-cumming,Robert Cumming,allargata,66.4,insider
+robert-cumming,Robert Cumming,allargata,69.8,insider
 richard-estes,Richard Estes,allargata,75.7,established
 jamie-nares-1,Jamie Nares,allargata,77.5,established
-adam-fuss,Adam Fuss,allargata,77.7,established
-danny-lyon,Danny Lyon,allargata,80.0,established
+adam-fuss,Adam Fuss,allargata,79.7,established
+danny-lyon,Danny Lyon,allargata,82.0,established
 patricia-piccinini,Patricia Piccinini,allargata,74.6,insider
 nina-beier,Nina Beier,allargata,81.5,insider
 jurgen-klauke,Jürgen Klauke,allargata,77.9,insider
@@ -564,7 +564,7 @@ polly-apfelbaum,Polly Apfelbaum,allargata,83.9,insider
 abelardo-morell,Abelardo Morell,allargata,76.1,established
 pia-camil-1,Pia Camil,allargata,86.5,insider
 james-siena,James Siena,allargata,80.5,established
-george-herms,George Herms,allargata,82.0,insider
+george-herms,George Herms,allargata,83.8,insider
 alyson-shotz,Alyson Shotz,allargata,75.3,insider
 william-villalongo,William Villalongo,allargata,80.6,insider
 jean-marc-bustamante,Jean-Marc Bustamante,allargata,72.0,insider
@@ -574,7 +574,7 @@ jean-luc-mylayne,Jean-Luc Mylayne,allargata,70.2,insider
 ulrike-rosenbach,Ulrike Rosenbach,allargata,63.4,insider
 soil-thornton,SoiL Thornton,allargata,80.5,established
 tina-barney,Tina Barney,allargata,82.6,established
-shinique-smith,Shinique Smith,allargata,85.5,established
+shinique-smith,Shinique Smith,allargata,86.8,established
 valerie-belin,Valérie Belin,allargata,82.4,insider
 nigel-cooke-b-dot-1973,Nigel Cooke (b.1973),allargata,79.1,established
 yan-lei,Yan Lei,allargata,76.1,insider
@@ -591,7 +591,7 @@ chiho-aoshima,Chiho Aoshima,allargata,77.6,insider
 katy-grannan,Katy Grannan,allargata,82.7,established
 ellen-berkenblit,Ellen Berkenblit,allargata,74.2,insider
 nicola-tyson,Nicola Tyson,allargata,89.0,established
-chris-killip,Chris Killip,allargata,76.3,insider
+chris-killip,Chris Killip,allargata,78.7,insider
 tony-fitzpatrick,Tony Fitzpatrick,allargata,83.0,insider
 david-batchelor,David Batchelor,allargata,80.6,insider
 richard-bosman,Richard Bosman,allargata,82.9,insider
@@ -608,7 +608,7 @@ ay-o,Ay-O,allargata,69.7,insider
 tsang-kin-wah,Tsang Kin-Wah,allargata,65.3,insider
 marijke-van-warmerdam,Marijke van Warmerdam,allargata,67.2,insider
 dennis-adams,Dennis Adams,allargata,68.7,insider
-mitch-epstein,Mitch Epstein,allargata,83.3,established
+mitch-epstein,Mitch Epstein,allargata,84.8,established
 sandy-skoglund,Sandy Skoglund,allargata,70.6,established
 jane-hammond,Jane Hammond,allargata,75.9,insider
 rachel-feinstein,Rachel Feinstein,allargata,80.9,insider
@@ -622,16 +622,16 @@ elena-del-rivero,Elena del Rivero,allargata,64.8,insider
 daniel-arsham,Daniel Arsham,allargata,91.1,established
 swoon,Swoon,allargata,79.2,insider
 r-crumb,R. Crumb,allargata,79.3,insider
-david-nash,David Nash,allargata,88.4,established
+david-nash,David Nash,allargata,89.5,established
 not-vital,Not Vital,allargata,79.4,established
 joseph-raffael,Joseph Raffael,allargata,80.9,insider
 thomas-eggerer,Thomas Eggerer,allargata,81.6,insider
-mel-kendrick,Mel Kendrick,allargata,72.5,insider
+mel-kendrick,Mel Kendrick,allargata,75.2,insider
 gerwald-rockenschaub,Gerwald Rockenschaub,allargata,75.2,insider
 kim-macconnel,Kim MacConnel,allargata,75.7,insider
 gillian-carnegie,Gillian Carnegie,allargata,74.5,insider
 david-rabinowitch,David Rabinowitch,allargata,72.2,insider
-thomas-joshua-cooper,Thomas Joshua Cooper,allargata,69.4,insider
+thomas-joshua-cooper,Thomas Joshua Cooper,allargata,72.4,insider
 mary-frank,Mary Frank,allargata,69.3,insider
 pierre-buraglio,Pierre Buraglio,allargata,64.0,insider
 yue-minjun,Yue Minjun,allargata,71.9,established
@@ -653,7 +653,7 @@ robert-hudson,Robert Hudson,allargata,65.0,insider
 charles-arnoldi,Charles Arnoldi,allargata,81.4,established
 kudzanai-chiurai,Kudzanai Chiurai,allargata,83.0,insider
 charles-avery,Charles Avery,allargata,79.0,insider
-jo-ann-callis-1,Jo Ann Callis,allargata,80.5,insider
+jo-ann-callis-1,Jo Ann Callis,allargata,82.4,insider
 bruce-mclean,Bruce McLean,allargata,73.6,insider
 judy-dater,Judy Dater,allargata,75.5,insider
 mark-cohen,Mark Cohen,allargata,74.8,insider
@@ -689,12 +689,12 @@ lara-schnitger,Lara Schnitger,allargata,70.0,insider
 paolo-canevari,Paolo Canevari,allargata,71.4,insider
 anne-and-patrick-poirier,Anne and Patrick Poirier,allargata,67.4,insider
 vitaly-komar,Vitaly Komar,allargata,61.8,insider
-deborah-kass,Deborah Kass,allargata,82.0,established
+deborah-kass,Deborah Kass,allargata,83.7,established
 wim-wenders,Wim Wenders,allargata,81.1,insider
 simon-norfolk,Simon Norfolk,allargata,80.2,insider
-frank-thiel,Frank Thiel,allargata,73.3,insider
+frank-thiel,Frank Thiel,allargata,75.9,insider
 athi-patra-ruga,Athi-Patra Ruga,allargata,83.8,established
-jim-goldberg,Jim Goldberg,allargata,79.4,insider
+jim-goldberg,Jim Goldberg,allargata,81.4,insider
 david-mach,David Mach,allargata,67.6,insider
 marco-breuer,Marco Breuer,allargata,72.4,insider
 lesley-dill,Lesley Dill,allargata,72.1,insider
@@ -716,12 +716,12 @@ peter-young,Peter Young,allargata,77.2,insider
 john-m-valadez,John M Valadez,allargata,79.0,insider
 matt-keegan,Matt Keegan,allargata,78.6,insider
 verne-dawson,Verne Dawson,allargata,75.0,insider
-katsura-funakoshi,Katsura Funakoshi,allargata,78.8,established
+katsura-funakoshi,Katsura Funakoshi,allargata,80.8,established
 sarah-braman,Sarah Braman,allargata,78.5,insider
 julia-fish,Julia Fish,allargata,71.8,insider
-luis-cruz-azaceta,Luis Cruz Azaceta,allargata,70.8,insider
+luis-cruz-azaceta,Luis Cruz Azaceta,allargata,73.7,insider
 jedd-garet,Jedd Garet,allargata,72.4,insider
-tim-davis,Tim Davis,allargata,70.9,insider
+tim-davis,Tim Davis,allargata,73.8,insider
 weng-fen,Weng Fen,allargata,71.0,insider
 steven-claydon,Steven Claydon,allargata,67.9,insider
 robert-zhao-renhui,Robert Zhao Renhui,allargata,72.5,insider
@@ -737,7 +737,7 @@ godfried-donkor,Godfried Donkor,allargata,70.7,insider
 mario-ceroli,Mario Ceroli,allargata,73.4,insider
 nicole-wermers,Nicole Wermers,allargata,78.6,insider
 noritoshi-hirakawa,Noritoshi Hirakawa,allargata,75.6,insider
-joan-nelson,Joan Nelson,allargata,71.9,insider
+joan-nelson,Joan Nelson,allargata,74.7,insider
 bob-and-roberta-smith,Bob and Roberta Smith,allargata,66.7,insider
 paul-van-hoeydonck,Paul van Hoeydonck,allargata,70.8,insider
 marcel-van-eeden,Marcel van Eeden,allargata,73.8,insider
@@ -774,7 +774,7 @@ matt-saunders,Matt Saunders,allargata,75.6,insider
 nathan-carter,Nathan Carter,allargata,80.7,insider
 john-henderson,John Henderson,allargata,81.6,insider
 billy-sullivan,Billy Sullivan,allargata,69.5,insider
-judith-joy-ross,Judith Joy Ross,allargata,74.0,insider
+judith-joy-ross,Judith Joy Ross,allargata,76.6,insider
 mario-bellini,Mario Bellini,allargata,72.7,insider
 pushpamala-n,Pushpamala N,allargata,72.2,insider
 reena-saini-kallat,Reena Saini Kallat,allargata,75.2,insider
@@ -788,7 +788,7 @@ jose-manuel-broto,Jose Manuel Broto,allargata,75.2,insider
 john-buck,John Buck,allargata,74.6,insider
 ernst-caramelle,Ernst Caramelle,allargata,66.1,insider
 bernard-cohen,Bernard Cohen,allargata,66.4,insider
-william-clift,William Clift,allargata,63.6,insider
+william-clift,William Clift,allargata,67.2,insider
 peter-nagy,Peter Nagy,allargata,72.1,insider
 michele-zaza,Michele Zaza,allargata,73.1,insider
 enrique-metinides,Enrique Metinides,allargata,67.4,insider
@@ -820,7 +820,7 @@ daniel-lefcourt,Daniel Lefcourt,allargata,65.6,insider
 sze-tsung-nicolas-leong,Sze Tsung Nicolás Leong,allargata,78.6,insider
 sam-messer,Sam Messer,allargata,74.9,insider
 glen-baxter,Glen Baxter,allargata,81.5,insider
-tom-wood,Tom Wood,allargata,80.9,insider
+tom-wood,Tom Wood,allargata,82.9,insider
 ed-fornieles,Ed Fornieles,allargata,81.3,insider
 tonico-lemos-auad,Tonico Lemos Auad,allargata,65.3,insider
 chen-wenbo-chen-wen-bo,Chen Wenbo 陈文波,allargata,65.8,insider
@@ -835,7 +835,7 @@ enoc-perez,Enoc Perez,allargata,80.6,established
 masami-teraoka,Masami Teraoka,allargata,69.8,insider
 sam-taylor-johnson,Sam Taylor-Johnson,allargata,81.8,established
 loretta-lux,Loretta Lux,allargata,72.5,established
-pia-fries,Pia Fries,allargata,82.1,insider
+pia-fries,Pia Fries,allargata,83.8,insider
 piero-pizzi-cannella,Piero Pizzi Cannella,allargata,79.4,insider
 julian-lethbridge,Julian Lethbridge,allargata,74.1,insider
 jeff-burton,Jeff Burton,allargata,72.0,insider
@@ -874,7 +874,7 @@ julie-roberts-b-1963,Julie Roberts (b. 1963),allargata,64.7,insider
 tomoko-sawada,Tomoko Sawada,allargata,66.8,insider
 adam-helms,Adam Helms,allargata,76.3,insider
 arsen-savadov,Arsen Savadov,allargata,69.6,insider
-tom-hunter,Tom Hunter,allargata,67.5,insider
+tom-hunter,Tom Hunter,allargata,70.7,insider
 jane-alexander,Jane Alexander,allargata,64.6,insider
 phyllis-galembo,Phyllis Galembo,allargata,73.4,insider
 toshikatsu-endo,Toshikatsu Endo,allargata,67.5,insider
@@ -889,13 +889,13 @@ john-zurier,John Zurier,allargata,89.5,insider
 goncalo-mabunda,Gonçalo Mabunda,allargata,71.6,insider
 ruby-neri,Ruby Neri,allargata,79.5,insider
 dieter-rams,Dieter Rams,allargata,78.1,insider
-jan-saudek,Jan Saudek,allargata,73.1,insider
+jan-saudek,Jan Saudek,allargata,75.8,insider
 giosetta-fioroni,Giosetta Fioroni,allargata,73.4,insider
 hannah-perry,Hannah Perry,allargata,84.8,insider
 carlos-rolon,Carlos Rolón,allargata,83.5,insider
 cyrus-kabiru,Cyrus Kabiru,allargata,73.3,insider
 hella-jongerius,Hella Jongerius,allargata,81.2,insider
-jacqueline-de-jong,Jacqueline de Jong,allargata,82.8,insider
+jacqueline-de-jong,Jacqueline de Jong,allargata,84.6,insider
 jessica-dickinson,Jessica Dickinson,allargata,78.2,insider
 jon-pylypchuk,Jon Pylypchuk,allargata,82.8,insider
 david-adamo,David Adamo,allargata,70.9,insider
@@ -942,13 +942,13 @@ steve-gianakos,Steve Gianakos,allargata,62.3,insider
 ma-liuming,Ma Liuming,allargata,65.0,insider
 antonio-ole,António Ole,allargata,54.7,insider
 willie-bester,Willie Bester,allargata,62.0,insider
-todd-hido,Todd Hido,allargata,83.9,established
+todd-hido,Todd Hido,allargata,85.3,established
 lita-albuquerque,Lita Albuquerque,allargata,82.0,insider
 hellen-van-meene,Hellen van Meene,allargata,79.4,insider
 shio-kusaka,Shio Kusaka,allargata,73.3,established
 dan-attoe,Dan Attoe,allargata,69.1,insider
 michelle-grabner,Michelle Grabner,allargata,79.5,insider
-luis-gonzalez-palma,Luis González Palma,allargata,71.8,insider
+luis-gonzalez-palma,Luis González Palma,allargata,74.6,insider
 richard-woods,Richard Woods,allargata,84.5,insider
 newsha-tavakolian,Newsha Tavakolian,allargata,78.5,insider
 george-osodi,George Osodi,allargata,70.6,insider
@@ -990,7 +990,7 @@ kate-shepherd,Kate Shepherd,allargata,76.2,insider
 fredrik-vaerslev,Fredrik Værslev,allargata,77.6,established
 donald-roller-wilson,Donald Roller Wilson,allargata,71.4,insider
 caitlin-cherry,Caitlin Cherry,allargata,70.5,insider
-david-maisel,David Maisel,allargata,72.2,insider
+david-maisel,David Maisel,allargata,75.0,insider
 daniel-turner,Daniel Turner,allargata,72.2,insider
 john-moore-b-dot-1941,John Moore (b.1941),allargata,81.4,insider
 bel-fullana,Bel Fullana,allargata,79.9,insider
@@ -1018,11 +1018,11 @@ craig-mcpherson,Craig McPherson,allargata,71.0,insider
 christian-ludwig-attersee,Christian Ludwig Attersee,allargata,58.2,established
 steven-holl,Steven Holl,allargata,60.2,insider
 franco-fontana,Franco Fontana,allargata,80.1,insider
-flor-garduno,Flor Garduño,allargata,81.9,insider
+flor-garduno,Flor Garduño,allargata,83.7,insider
 marco-tirelli,Marco Tirelli,allargata,72.3,insider
 dirk-braeckman,Dirk Braeckman,allargata,81.9,insider
 sui-jianguo-sui-jian-guo,Sui Jianguo 隋建国,allargata,70.8,insider
-lynn-geesaman,Lynn Geesaman,allargata,86.5,insider
+lynn-geesaman,Lynn Geesaman,allargata,87.7,insider
 bill-jacobson,Bill Jacobson,allargata,68.8,insider
 richard-hudson,Richard Hudson,allargata,78.1,insider
 lee-jaffe,Lee Jaffe,allargata,68.4,insider
@@ -1050,13 +1050,13 @@ squeak-carnwath,Squeak Carnwath,allargata,78.5,insider
 ronald-davis,Ronald Davis,allargata,74.9,insider
 kim-gordon,Kim Gordon,allargata,78.9,insider
 nendo,nendo,allargata,75.2,insider
-christopher-brown,Christopher Brown,allargata,71.3,established
+christopher-brown,Christopher Brown,allargata,74.2,established
 david-humphrey,David Humphrey,allargata,78.0,insider
 teppei-kaneuji,Teppei Kaneuji,allargata,77.1,insider
 melissa-brown,Melissa Brown,allargata,71.0,insider
 djordje-ozbolt,Djordje Ozbolt,allargata,68.9,insider
 william-j-obrien,William J. O'Brien,allargata,74.4,established
-martin-kline,Martin Kline,allargata,81.4,insider
+martin-kline,Martin Kline,allargata,83.2,insider
 nunzio,Nunzio,allargata,79.0,insider
 bernd-ribbeck,Bernd Ribbeck,allargata,67.0,insider
 luis-felipe-noe,Luis Felipe Noe,allargata,76.0,insider
@@ -1066,7 +1066,7 @@ jacob-dahlgren,Jacob Dahlgren,allargata,66.9,insider
 william-daniels,William Daniels,allargata,57.8,insider
 marnie-weber,Marnie Weber,allargata,63.6,insider
 richard-shaw,Richard Shaw,allargata,65.5,insider
-sandra-ramos,Sandra Ramos,allargata,70.4,insider
+sandra-ramos,Sandra Ramos,allargata,73.7,insider
 steven-sorman,Steven Sorman,allargata,60.2,insider
 angelo-filomeno,Angelo Filomeno,allargata,65.0,insider
 valerie-favre,Valérie Favre,allargata,63.0,insider
@@ -1087,7 +1087,7 @@ fereydoun-ave,Fereydoun Ave,allargata,72.3,emerging
 helmut-dorner,Helmut Dorner,allargata,61.5,emerging
 michael-light,Michael Light,allargata,59.8,emerging
 joe-coleman,Joe Coleman,allargata,68.0,emerging
-sharon-louden,Sharon Louden,allargata,68.3,emerging
+sharon-louden,Sharon Louden,allargata,71.5,emerging
 christian-eckart,Christian Eckart,allargata,64.1,emerging
 bernard-plossu,Bernard Plossu,allargata,67.3,emerging
 peter-lodato,Peter Lodato,allargata,67.3,emerging
@@ -1117,7 +1117,7 @@ patrick-hughes,Patrick Hughes,allargata,70.2,hype
 rinko-kawauchi,Rinko Kawauchi,allargata,66.8,emerging
 jock-sturges,Jock Sturges,allargata,74.8,emerging
 alex-grey,Alex Grey,allargata,80.1,emerging
-jiha-moon,Jiha Moon,allargata,76.1,emerging
+jiha-moon,Jiha Moon,allargata,78.7,emerging
 suzanne-caporael,Suzanne Caporael,allargata,77.4,emerging
 tim-burton,Tim Burton,allargata,77.2,emerging
 natalie-frank,Natalie Frank,allargata,75.3,emerging
@@ -1145,7 +1145,7 @@ soly-cisse,Soly Cissé,allargata,73.3,emerging
 ruby-onyinyechi-amanze,ruby onyinyechi amanze,allargata,68.1,emerging
 david-ligare,David Ligare,allargata,72.7,emerging
 paolo-ventura,Paolo Ventura,allargata,64.0,emerging
-matthew-pillsbury,Matthew Pillsbury,allargata,72.2,emerging
+matthew-pillsbury,Matthew Pillsbury,allargata,75.0,emerging
 laura-mcphee,Laura McPhee,allargata,75.3,emerging
 mcdermott-and-mcgough,McDermott & McGough,allargata,72.2,emerging
 ernest-pignon-ernest,Ernest Pignon-Ernest,allargata,66.7,emerging
@@ -1186,7 +1186,7 @@ alison-elizabeth-taylor,Alison Elizabeth Taylor,allargata,75.0,emerging
 darren-waterston,Darren Waterston,allargata,67.9,emerging
 william-tillyer,William Tillyer,allargata,54.5,emerging
 toots-zynsky,Toots Zynsky,allargata,69.2,emerging
-jogen-chowdhury,Jogen Chowdhury,allargata,65.9,hype
+jogen-chowdhury,Jogen Chowdhury,allargata,69.3,hype
 omar-galliani,Omar Galliani,allargata,62.2,emerging
 adeela-suleman,Adeela Suleman,allargata,66.6,emerging
 jonathan-seliger,Jonathan Seliger,allargata,65.7,emerging
@@ -1277,12 +1277,12 @@ marco-cingolani,Marco Cingolani,allargata,52.9,emerging
 mark-ryden,Mark Ryden,allargata,76.8,hype
 hajime-sorayama,Hajime Sorayama,allargata,70.8,hype
 michael-kenna,Michael Kenna,allargata,74.7,hype
-julie-blackmon,Julie Blackmon,allargata,73.4,hype
+julie-blackmon,Julie Blackmon,allargata,76.1,hype
 terry-richardson,Terry Richardson,allargata,72.0,emerging
 jun-kaneko,Jun Kaneko,allargata,67.2,emerging
 gottfried-helnwein,Gottfried Helnwein,allargata,63.9,hype
 harry-gruyaert,Harry Gruyaert,allargata,70.5,emerging
-jeff-brouws,Jeff Brouws,allargata,73.2,hype
+jeff-brouws,Jeff Brouws,allargata,75.9,hype
 march-avery,March Avery,allargata,74.7,hype
 leonce-raphael-agbodjelou,Leonce Raphael Agbodjelou,allargata,67.8,emerging
 kishin-shinoyama,Kishin Shinoyama,allargata,72.2,emerging
@@ -1299,7 +1299,7 @@ laxma-goud,Laxma Goud,allargata,68.0,hype
 bob-gruen,Bob Gruen,allargata,65.3,emerging
 james-franco,James Franco,allargata,65.5,emerging
 luo-brothers,Luo Brothers,allargata,58.5,emerging
-philip-akkerman,Philip Akkerman,allargata,59.0,emerging
+philip-akkerman,Philip Akkerman,allargata,63.1,emerging
 albert-paley,Albert Paley,allargata,60.8,emerging
 robert-jessup,Robert Jessup,allargata,56.8,emerging
 miles-aldridge,Miles Aldridge,allargata,63.7,emerging
@@ -1596,191 +1596,191 @@ waldemar-zimbelmann,Waldemar Zimbelmann,allargata,27.5,emerging
 bjorn-persson,BJÖRN PERSSON,allargata,31.4,emerging
 walter-robinson-1,Walter Robinson,allargata,24.1,emerging
 tsuyoshi-ozawa,Tsuyoshi Ozawa,recuperati_watch,91.9,
-phil-collins,Phil Collins,recuperati_watch,91.1,
-michael-byron,Michael Byron,recuperati_watch,88.2,
-joshua-neustein,Joshua Neustein,recuperati_watch,87.6,
-keith-milow,Keith Milow,recuperati_watch,86.7,
-donald-lipski,Donald Lipski,recuperati_watch,86.5,
-aleksandra-mir,Aleksandra Mir,recuperati_watch,86.1,
-timothy-greenfield-sanders,Timothy Greenfield-Sanders,recuperati_watch,85.5,
-bill-woodrow,Bill Woodrow,recuperati_watch,84.7,
-cathy-de-monchaux,Cathy de Monchaux,recuperati_watch,84.6,
-janet-laurence,Janet Laurence,recuperati_watch,83.7,
-matthew-darbyshire,Matthew Darbyshire,recuperati_watch,83.6,
-john-murphy-b-dot-1945,John Murphy (b.1945),recuperati_watch,83.4,
-callum-morton,Callum Morton,recuperati_watch,83.3,
-james-webb-b-1975,James Webb (b. 1975),recuperati_watch,83.0,
-peter-booth,Peter Booth,recuperati_watch,82.8,
-tetsuya-noda,Tetsuya Noda,recuperati_watch,82.8,
-bryan-hunt,Bryan Hunt,recuperati_watch,82.2,
-wesley-kimler,Wesley Kimler,recuperati_watch,82.1,
-michele-zalopany,Michele Zalopany,recuperati_watch,82.1,
-philippe-favier,Philippe Favier,recuperati_watch,81.7,
-marc-couturier,Marc Couturier,recuperati_watch,81.6,
-ange-leccia,Ange Leccia,recuperati_watch,81.5,
-willie-birch,Willie Birch,recuperati_watch,81.3,
-david-thorpe,David Thorpe,recuperati_watch,81.3,
-lynton-wells,Lynton Wells,recuperati_watch,81.2,
-roland-flexner,Roland Flexner,recuperati_watch,81.1,
-thomas-locher,Thomas Locher,recuperati_watch,81.0,
-wes-mills,Wes Mills,recuperati_watch,81.0,
-lois-lane,Lois Lane,recuperati_watch,80.7,
-bernard-pages,Bernard Pagés,recuperati_watch,80.7,
-stefano-di-stasio,Stefano Di Stasio,recuperati_watch,80.2,
-dove-bradshaw,Dove Bradshaw,recuperati_watch,80.1,
-bruno-ceccobelli,Bruno Ceccobelli,recuperati_watch,80.1,
-felix-droese,Felix Droese,recuperati_watch,80.0,
-aaron-fink,Aaron Fink,recuperati_watch,80.0,
-jean-luc-verna,Jean-Luc Verna,recuperati_watch,80.0,
-charles-sandison,Charles Sandison,recuperati_watch,79.8,
-stephane-calais,Stéphane Calais,recuperati_watch,79.5,
-pinchas-cohen-gan,Pinchas Cohen Gan,recuperati_watch,79.2,
-dirk-bell,Dirk Bell,recuperati_watch,79.0,
-meredyth-sparks,Meredyth Sparks,recuperati_watch,79.0,
-david-deutsch,David Deutsch,recuperati_watch,78.7,
-christiana-soulou,Christiana Soulou,recuperati_watch,78.6,
-gerard-titus-carmel,Gérard Titus-Carmel,recuperati_watch,78.4,
-ken-friedman,Ken Friedman,recuperati_watch,78.2,
-shelby-lee-adams,Shelby Lee Adams,recuperati_watch,78.1,
-luigi-mainolfi,Luigi Mainolfi,recuperati_watch,77.7,
+phil-collins,Phil Collins,recuperati_watch,91.5,
+michael-byron,Michael Byron,recuperati_watch,88.7,
+joshua-neustein,Joshua Neustein,recuperati_watch,87.7,
+keith-milow,Keith Milow,recuperati_watch,86.8,
+donald-lipski,Donald Lipski,recuperati_watch,86.7,
+aleksandra-mir,Aleksandra Mir,recuperati_watch,86.2,
+timothy-greenfield-sanders,Timothy Greenfield-Sanders,recuperati_watch,85.6,
+bill-woodrow,Bill Woodrow,recuperati_watch,84.8,
+cathy-de-monchaux,Cathy de Monchaux,recuperati_watch,84.7,
+janet-laurence,Janet Laurence,recuperati_watch,83.9,
+matthew-darbyshire,Matthew Darbyshire,recuperati_watch,83.7,
+john-murphy-b-dot-1945,John Murphy (b.1945),recuperati_watch,83.7,
+callum-morton,Callum Morton,recuperati_watch,83.4,
+james-webb-b-1975,James Webb (b. 1975),recuperati_watch,83.2,
+tetsuya-noda,Tetsuya Noda,recuperati_watch,83.0,
+peter-booth,Peter Booth,recuperati_watch,82.9,
+bryan-hunt,Bryan Hunt,recuperati_watch,82.4,
+wesley-kimler,Wesley Kimler,recuperati_watch,82.2,
+michele-zalopany,Michele Zalopany,recuperati_watch,82.2,
+philippe-favier,Philippe Favier,recuperati_watch,81.9,
+marc-couturier,Marc Couturier,recuperati_watch,81.7,
+ange-leccia,Ange Leccia,recuperati_watch,81.6,
+willie-birch,Willie Birch,recuperati_watch,81.4,
+david-thorpe,David Thorpe,recuperati_watch,81.4,
+lynton-wells,Lynton Wells,recuperati_watch,81.3,
+roland-flexner,Roland Flexner,recuperati_watch,81.2,
+thomas-locher,Thomas Locher,recuperati_watch,81.1,
+wes-mills,Wes Mills,recuperati_watch,81.1,
+lois-lane,Lois Lane,recuperati_watch,80.8,
+bernard-pages,Bernard Pagés,recuperati_watch,80.8,
+dove-bradshaw,Dove Bradshaw,recuperati_watch,80.3,
+stefano-di-stasio,Stefano Di Stasio,recuperati_watch,80.3,
+bruno-ceccobelli,Bruno Ceccobelli,recuperati_watch,80.2,
+felix-droese,Felix Droese,recuperati_watch,80.1,
+aaron-fink,Aaron Fink,recuperati_watch,80.1,
+jean-luc-verna,Jean-Luc Verna,recuperati_watch,80.1,
+charles-sandison,Charles Sandison,recuperati_watch,79.9,
+stephane-calais,Stéphane Calais,recuperati_watch,79.6,
+pinchas-cohen-gan,Pinchas Cohen Gan,recuperati_watch,79.4,
+dirk-bell,Dirk Bell,recuperati_watch,79.2,
+meredyth-sparks,Meredyth Sparks,recuperati_watch,79.1,
+david-deutsch,David Deutsch,recuperati_watch,78.8,
+christiana-soulou,Christiana Soulou,recuperati_watch,78.8,
+gerard-titus-carmel,Gérard Titus-Carmel,recuperati_watch,78.6,
+ken-friedman,Ken Friedman,recuperati_watch,78.3,
+shelby-lee-adams,Shelby Lee Adams,recuperati_watch,78.2,
+luigi-mainolfi,Luigi Mainolfi,recuperati_watch,77.8,
+jorg-herold,Jörg Herold,recuperati_watch,77.7,
 joel-fisher,Joel Fisher,recuperati_watch,77.6,
-jorg-herold,Jörg Herold,recuperati_watch,77.6,
-michael-steiner-b-1945,Michael Steiner (b. 1945),recuperati_watch,77.3,
-john-seery,John Seery,recuperati_watch,77.3,
-robert-melee,Robert Melee,recuperati_watch,77.2,
-sissi,Sissi,recuperati_watch,77.2,
+michael-steiner-b-1945,Michael Steiner (b. 1945),recuperati_watch,77.4,
+john-seery,John Seery,recuperati_watch,77.4,
+robert-melee,Robert Melee,recuperati_watch,77.3,
+sissi,Sissi,recuperati_watch,77.3,
 george-stoll,George Stoll,recuperati_watch,77.0,
-john-davies,John Davies,recuperati_watch,76.6,
-gianni-dessi,Gianni Dessì,recuperati_watch,76.4,
-peter-robinson-1,Peter Robinson,recuperati_watch,76.0,
-anna-jermolaewa,Anna Jermolaewa,recuperati_watch,75.9,
-hans-schabus,Hans Schabus,recuperati_watch,75.7,
-andrew-mania,Andrew Mania,recuperati_watch,75.6,
-fiona-pardington,Fiona Pardington,recuperati_watch,75.3,
-lois-conner,Lois Conner,recuperati_watch,75.2,
-neal-slavin,Neal Slavin,recuperati_watch,75.2,
-tommaso-cascella,Tommaso Cascella,recuperati_watch,74.9,
-emo-verkerk,Emo Verkerk,recuperati_watch,74.9,
-daniel-dezeuze,Daniel Dezeuze,recuperati_watch,74.8,
-mario-dellavedova,Mario Dellavedova,recuperati_watch,74.5,
-darryl-hughto,Darryl Hughto,recuperati_watch,73.9,
-jiri-david,Jiří David,recuperati_watch,73.9,
-philippe-mayaux,Philippe Mayaux,recuperati_watch,73.9,
-peter-sandbichler,Peter Sandbichler,recuperati_watch,73.9,
-jan-vanriet,Jan Vanriet,recuperati_watch,73.8,
-laszlo-feher,László Fehér,recuperati_watch,73.6,
-renato-ranaldi,Renato Ranaldi,recuperati_watch,73.6,
-peter-bommels,Peter Bömmels,recuperati_watch,73.3,
-stephen-cox,Stephen Cox,recuperati_watch,73.3,
-james-romberger,James Romberger,recuperati_watch,73.2,
-dan-wolgers,Dan Wolgers,recuperati_watch,73.1,
-gal-weinstein,Gal Weinstein,recuperati_watch,72.5,
-roberto-juarez,Roberto Juarez,recuperati_watch,72.2,
-sheng-qi,Sheng Qi,recuperati_watch,72.2,
-margherita-spiluttini,Margherita Spiluttini,recuperati_watch,72.2,
-nino-longobardi,Nino Longobardi,recuperati_watch,71.8,
-shahriar-ahmadi,Shahriar Ahmadi,recuperati_watch,71.7,
-simon-linke,Simon Linke,recuperati_watch,71.7,
-chema-cobo,Chema Cobo,recuperati_watch,71.6,
-rita-duffy,Rita Duffy,recuperati_watch,71.5,
-david-dawson,David Dawson,recuperati_watch,71.4,
-adrian-wiszniewski,Adrian Wiszniewski,recuperati_watch,71.3,
-abe-frajndlich,Abe Frajndlich,recuperati_watch,70.7,
-carter-mull,Carter Mull,recuperati_watch,70.7,
-michael-druks,Michael Druks,recuperati_watch,70.6,
-benjamin-edwards,Benjamin Edwards,recuperati_watch,70.6,
-guan-wei,Guan Wei,recuperati_watch,70.5,
-deloss-mcgraw,DeLoss McGraw,recuperati_watch,70.3,
-peter-stauss,Peter Stauss,recuperati_watch,70.3,
-david-remfry,David Remfry,recuperati_watch,70.2,
-paul-thompson,Paul Thompson,recuperati_watch,70.1,
-jan-knap,Jan Knap,recuperati_watch,70.0,
-ulrike-lienbacher,Ulrike Lienbacher,recuperati_watch,69.9,
+john-davies,John Davies,recuperati_watch,76.7,
+gianni-dessi,Gianni Dessì,recuperati_watch,76.5,
+peter-robinson-1,Peter Robinson,recuperati_watch,76.1,
+anna-jermolaewa,Anna Jermolaewa,recuperati_watch,76.0,
+hans-schabus,Hans Schabus,recuperati_watch,75.8,
+andrew-mania,Andrew Mania,recuperati_watch,75.7,
+fiona-pardington,Fiona Pardington,recuperati_watch,75.4,
+lois-conner,Lois Conner,recuperati_watch,75.3,
+neal-slavin,Neal Slavin,recuperati_watch,75.3,
+tommaso-cascella,Tommaso Cascella,recuperati_watch,75.1,
+emo-verkerk,Emo Verkerk,recuperati_watch,75.1,
+daniel-dezeuze,Daniel Dezeuze,recuperati_watch,75.0,
+mario-dellavedova,Mario Dellavedova,recuperati_watch,74.8,
+darryl-hughto,Darryl Hughto,recuperati_watch,74.2,
+philippe-mayaux,Philippe Mayaux,recuperati_watch,74.2,
+peter-sandbichler,Peter Sandbichler,recuperati_watch,74.2,
+jiri-david,Jiří David,recuperati_watch,74.1,
+jan-vanriet,Jan Vanriet,recuperati_watch,74.1,
+renato-ranaldi,Renato Ranaldi,recuperati_watch,73.9,
+laszlo-feher,László Fehér,recuperati_watch,73.8,
+peter-bommels,Peter Bömmels,recuperati_watch,73.6,
+stephen-cox,Stephen Cox,recuperati_watch,73.5,
+james-romberger,James Romberger,recuperati_watch,73.4,
+dan-wolgers,Dan Wolgers,recuperati_watch,73.4,
+gal-weinstein,Gal Weinstein,recuperati_watch,72.7,
+roberto-juarez,Roberto Juarez,recuperati_watch,72.4,
+sheng-qi,Sheng Qi,recuperati_watch,72.3,
+margherita-spiluttini,Margherita Spiluttini,recuperati_watch,72.3,
+nino-longobardi,Nino Longobardi,recuperati_watch,72.0,
+shahriar-ahmadi,Shahriar Ahmadi,recuperati_watch,71.8,
+chema-cobo,Chema Cobo,recuperati_watch,71.8,
+simon-linke,Simon Linke,recuperati_watch,71.8,
+rita-duffy,Rita Duffy,recuperati_watch,71.7,
+david-dawson,David Dawson,recuperati_watch,71.5,
+adrian-wiszniewski,Adrian Wiszniewski,recuperati_watch,71.5,
+abe-frajndlich,Abe Frajndlich,recuperati_watch,70.8,
+carter-mull,Carter Mull,recuperati_watch,70.8,
+michael-druks,Michael Druks,recuperati_watch,70.7,
+benjamin-edwards,Benjamin Edwards,recuperati_watch,70.7,
+guan-wei,Guan Wei,recuperati_watch,70.6,
+deloss-mcgraw,DeLoss McGraw,recuperati_watch,70.5,
+peter-stauss,Peter Stauss,recuperati_watch,70.5,
+david-remfry,David Remfry,recuperati_watch,70.4,
+paul-thompson,Paul Thompson,recuperati_watch,70.2,
+jan-knap,Jan Knap,recuperati_watch,70.1,
+ulrike-lienbacher,Ulrike Lienbacher,recuperati_watch,70.1,
+marko-spalatin,Marko Spalatin,recuperati_watch,70.1,
 giuseppe-maraniello,Giuseppe Maraniello,recuperati_watch,69.9,
-marko-spalatin,Marko Spalatin,recuperati_watch,69.9,
-eric-poitevin,Eric Poitevin,recuperati_watch,69.8,
-antonio-riello,Antonio Riello,recuperati_watch,69.7,
-jakob-bill,Jakob Bill,recuperati_watch,69.5,
-nicolas-chardon,Nicolas Chardon,recuperati_watch,69.5,
+eric-poitevin,Eric Poitevin,recuperati_watch,69.9,
+antonio-riello,Antonio Riello,recuperati_watch,69.9,
+jakob-bill,Jakob Bill,recuperati_watch,69.6,
+nicolas-chardon,Nicolas Chardon,recuperati_watch,69.6,
+kyoko-murase,Kyoko Murase,recuperati_watch,69.6,
+terrence-musekiwa,Terrence Musekiwa,recuperati_watch,69.6,
+ivan-capote,Ivan Capote,recuperati_watch,69.5,
 blanca-munoz,Blanca Muñoz,recuperati_watch,69.5,
-kyoko-murase,Kyoko Murase,recuperati_watch,69.5,
-terrence-musekiwa,Terrence Musekiwa,recuperati_watch,69.5,
-ivan-capote,Ivan Capote,recuperati_watch,69.3,
-tillman-kaiser,Tillman Kaiser,recuperati_watch,69.1,
-melinda-harper,Melinda Harper,recuperati_watch,68.9,
-marianne-heske,Marianne Heske,recuperati_watch,68.8,
-yuree-kensaku,Yuree Kensaku,recuperati_watch,68.7,
-franz-graf,Franz Graf,recuperati_watch,68.6,
-benjamin-levy,Benjamin Levy,recuperati_watch,68.3,
-michel-nedjar,Michel Nedjar,recuperati_watch,68.3,
+tillman-kaiser,Tillman Kaiser,recuperati_watch,69.2,
+melinda-harper,Melinda Harper,recuperati_watch,69.1,
+marianne-heske,Marianne Heske,recuperati_watch,68.9,
+franz-graf,Franz Graf,recuperati_watch,68.8,
+yuree-kensaku,Yuree Kensaku,recuperati_watch,68.8,
+benjamin-levy,Benjamin Levy,recuperati_watch,68.4,
+michel-nedjar,Michel Nedjar,recuperati_watch,68.4,
+albrecht-fuchs,Albrecht Fuchs,recuperati_watch,68.2,
+willy-heeks,Willy Heeks,recuperati_watch,68.2,
 richard-hickam,Richard Hickam,recuperati_watch,68.2,
-albrecht-fuchs,Albrecht Fuchs,recuperati_watch,68.1,
-willy-heeks,Willy Heeks,recuperati_watch,68.1,
-li-gang,Li Gang,recuperati_watch,68.1,
-rob-birza,Rob Birza,recuperati_watch,68.0,
-claus-goedicke,Claus Goedicke,recuperati_watch,67.9,
-sara-flynn,Sara Flynn,recuperati_watch,67.8,
-ferran-garcia-sevilla,Ferran García Sevilla,recuperati_watch,67.8,
-zebedee-jones,Zebedee Jones,recuperati_watch,67.8,
-li-yan,Li Yan,recuperati_watch,67.8,
-nazareth-pacheco,Nazareth Pacheco,recuperati_watch,67.7,
+li-gang,Li Gang,recuperati_watch,68.2,
+rob-birza,Rob Birza,recuperati_watch,68.1,
+claus-goedicke,Claus Goedicke,recuperati_watch,68.0,
+sara-flynn,Sara Flynn,recuperati_watch,67.9,
+ferran-garcia-sevilla,Ferran García Sevilla,recuperati_watch,67.9,
+zebedee-jones,Zebedee Jones,recuperati_watch,67.9,
+li-yan,Li Yan,recuperati_watch,67.9,
+nazareth-pacheco,Nazareth Pacheco,recuperati_watch,67.8,
 chittrovanu-mazumdar,Chittrovanu Mazumdar,recuperati_watch,67.4,
-michael-kienzer,Michael Kienzer,recuperati_watch,67.2,
-guy-limone,Guy Limone,recuperati_watch,67.2,
-sharifah-fatimah-zubir,Sharifah Fatimah Zubir,recuperati_watch,67.2,
-dhruva-mistry,Dhruva Mistry,recuperati_watch,67.1,
-vaclav-pozarek,Vaclav Pozarek,recuperati_watch,67.1,
+michael-kienzer,Michael Kienzer,recuperati_watch,67.3,
+guy-limone,Guy Limone,recuperati_watch,67.3,
+sharifah-fatimah-zubir,Sharifah Fatimah Zubir,recuperati_watch,67.3,
+dhruva-mistry,Dhruva Mistry,recuperati_watch,67.2,
+vaclav-pozarek,Vaclav Pozarek,recuperati_watch,67.2,
 sigrid-holmwood,Sigrid Holmwood,recuperati_watch,67.0,
-james-hopkins,James Hopkins,recuperati_watch,66.9,
-reuben-paterson,Reuben Paterson,recuperati_watch,66.8,
-maja-vukoje,Maja Vukoje,recuperati_watch,66.8,
-damien-cabanes,Damien Cabanes,recuperati_watch,66.7,
+james-hopkins,James Hopkins,recuperati_watch,67.0,
+reuben-paterson,Reuben Paterson,recuperati_watch,66.9,
+maja-vukoje,Maja Vukoje,recuperati_watch,66.9,
+damien-cabanes,Damien Cabanes,recuperati_watch,66.8,
 angki-purbandono,Angki Purbandono,recuperati_watch,66.7,
-francois-bauchet,François Bauchet,recuperati_watch,66.5,
-nicholas-byrne,Nicholas Byrne,recuperati_watch,66.4,
-johanna-kandl-1,Johanna Kandl,recuperati_watch,66.4,
+francois-bauchet,François Bauchet,recuperati_watch,66.6,
+nicholas-byrne,Nicholas Byrne,recuperati_watch,66.6,
+johanna-kandl-1,Johanna Kandl,recuperati_watch,66.5,
 philippe-ramette,Philippe Ramette,recuperati_watch,66.4,
-kawano-shoko,Kawano Shoko,recuperati_watch,66.3,
-elmar-trenkwalder,Elmar Trenkwalder,recuperati_watch,66.1,
-robert-schad,Robert Schad,recuperati_watch,66.0,
+kawano-shoko,Kawano Shoko,recuperati_watch,66.4,
+elmar-trenkwalder,Elmar Trenkwalder,recuperati_watch,66.2,
+robert-schad,Robert Schad,recuperati_watch,66.1,
+till-freiwald,Till Freiwald,recuperati_watch,65.8,
 daniel-torres,Daniel Torres,recuperati_watch,65.8,
-till-freiwald,Till Freiwald,recuperati_watch,65.7,
 francisco-infante-arana,Francisco Infante-Arana,recuperati_watch,65.7,
 dieter-hacker,Dieter Hacker,recuperati_watch,65.6,
 li-shuang-li-shuang,Li Shuang 李爽,recuperati_watch,65.6,
+ernestine-tahedl,Ernestine Tahedl,recuperati_watch,65.6,
 k-laxma-goud,K. LAXMA GOUD,recuperati_watch,65.5,
-ernestine-tahedl,Ernestine Tahedl,recuperati_watch,65.5,
 marie-jo-lafontaine,Marie-Jo Lafontaine,recuperati_watch,65.4,
 henk-visch,Henk Visch,recuperati_watch,65.4,
+lydie-arickx,Lydie Arickx,recuperati_watch,65.1,
 mark-citret-1,Mark Citret,recuperati_watch,65.1,
-lydie-arickx,Lydie Arickx,recuperati_watch,65.0,
+josef-felix-muller,Josef Felix Müller,recuperati_watch,65.1,
+pedro-proenca,Pedro Proença,recuperati_watch,65.1,
+su-xinping-su-xin-ping,Su Xinping 苏新平,recuperati_watch,65.1,
 eamon-colman,Eamon Colman,recuperati_watch,65.0,
-josef-felix-muller,Josef Felix Müller,recuperati_watch,65.0,
 jin-han,Jin Han,recuperati_watch,65.0,
-pedro-proenca,Pedro Proença,recuperati_watch,65.0,
-su-xinping-su-xin-ping,Su Xinping 苏新平,recuperati_watch,65.0,
+maurizio-cannavacciuolo,Maurizio Cannavacciuolo,recuperati_watch,64.8,
 fang-di,Fang Di,recuperati_watch,64.8,
 peter-schlesinger,Peter Schlesinger,recuperati_watch,64.8,
+christoph-schmidberger,Christoph Schmidberger,recuperati_watch,64.8,
 mark-alexander,Mark Alexander,recuperati_watch,64.7,
-maurizio-cannavacciuolo,Maurizio Cannavacciuolo,recuperati_watch,64.7,
-christoph-schmidberger,Christoph Schmidberger,recuperati_watch,64.7,
-fernando-canovas,Fernando Canovas,recuperati_watch,64.2,
-roberto-magalhaes,Roberto Magalhães,recuperati_watch,64.2,
+fernando-canovas,Fernando Canovas,recuperati_watch,64.3,
+roberto-magalhaes,Roberto Magalhães,recuperati_watch,64.3,
 pu-jie,Pu Jie,recuperati_watch,64.2,
 gianni-asdrubali,Gianni Asdrubali,recuperati_watch,64.1,
 steven-cohen,Steven Cohen,recuperati_watch,64.1,
+jordi-teixidor,Jordi Teixidor,recuperati_watch,64.1,
 tim-johnson-b-1947,Tim Johnson (b. 1947),recuperati_watch,64.1,
 gottfried-bechtold,Gottfried Bechtold,recuperati_watch,64.0,
 sara-hughes,Sara Hughes,recuperati_watch,64.0,
 helge-leiberg,Helge Leiberg,recuperati_watch,64.0,
-jordi-teixidor,Jordi Teixidor,recuperati_watch,64.0,
 ronan-barrot,Ronan Barrot,recuperati_watch,63.9,
 liu-weijian,Liu Weijian,recuperati_watch,63.9,
 laurence-aberhart,Laurence Aberhart,recuperati_watch,63.7,
 thomas-helbig,Thomas Helbig,recuperati_watch,63.7,
+winner-jumalon,winner jumalon,recuperati_watch,63.7,
 naofumi-maruyama,Naofumi Maruyama,recuperati_watch,63.7,
 rui-sanches,Rui Sanches,recuperati_watch,63.7,
-winner-jumalon,winner jumalon,recuperati_watch,63.6,
 michael-wilkinson-b-1965,Michael Wilkinson (b. 1965),recuperati_watch,63.6,
 marlene-mocquet,Marlene Mocquet,recuperati_watch,63.6,
 stephen-bush,Stephen Bush,recuperati_watch,63.4,
@@ -1789,50 +1789,50 @@ tammy-garcia,Tammy Garcia,recuperati_watch,63.1,
 alain-le-yaouanc,Alain Le Yaouanc,recuperati_watch,63.0,
 colin-watson,Colin Watson,recuperati_watch,62.9,
 xu-yong,Xu Yong,recuperati_watch,62.8,
+massimo-barzagli,Massimo Barzagli,recuperati_watch,62.7,
 stefan-de-jaeger,Stefan De Jaeger,recuperati_watch,62.7,
-massimo-barzagli,Massimo Barzagli,recuperati_watch,62.6,
 massimo-iosa-ghini,Massimo Iosa-Ghini,recuperati_watch,62.6,
-naomi-leshem,Naomi Leshem,recuperati_watch,62.0,
+naomi-leshem,Naomi Leshem,recuperati_watch,62.1,
 seung-yul-oh,Seung Yul Oh,recuperati_watch,61.8,
 tomoko-shioyasu,Tomoko Shioyasu,recuperati_watch,61.8,
-charles-mayton,Charles Mayton,recuperati_watch,61.5,
-nick-miller,Nick Miller,recuperati_watch,61.5,
-markus-selg,Markus Selg,recuperati_watch,61.5,
-meta-isaeus-berlin,Meta Isaeus-Berlin,recuperati_watch,61.1,
+charles-mayton,Charles Mayton,recuperati_watch,61.6,
+nick-miller,Nick Miller,recuperati_watch,61.6,
+markus-selg,Markus Selg,recuperati_watch,61.6,
+meta-isaeus-berlin,Meta Isaeus-Berlin,recuperati_watch,61.2,
 jimmy-ong-wang-wen-qing,Jimmy Ong 王文清,recuperati_watch,61.0,
 timothy-cook,Timothy Cook,recuperati_watch,60.9,
 loic-le-groumellec,Loïc Le Groumellec,recuperati_watch,60.9,
 zhai-liang,Zhai Liang,recuperati_watch,60.9,
 anne-wallace,Anne Wallace,recuperati_watch,60.9,
 hannes-mlenek,Hannes Mlenek,recuperati_watch,60.7,
+nicola-bolla,Nicola Bolla,recuperati_watch,60.6,
 oliver-dorfer,Oliver Dorfer,recuperati_watch,60.6,
 xavier-noiret-thome,Xavier Noiret-Thomé,recuperati_watch,60.6,
 jakub-spanhel,Jakub Špaňhel,recuperati_watch,60.6,
 kazuki-umezawa,Kazuki Umezawa,recuperati_watch,60.6,
-nicola-bolla,Nicola Bolla,recuperati_watch,60.5,
-christoph-steinmeyer,Christoph Steinmeyer,recuperati_watch,60.4,
+christoph-steinmeyer,Christoph Steinmeyer,recuperati_watch,60.5,
 maria-serebriakova,Maria Serebriakova,recuperati_watch,60.3,
 rodney-alan-greenblat,Rodney Alan Greenblat,recuperati_watch,60.1,
 vittorio-messina,Vittorio Messina,recuperati_watch,60.1,
 boris-becker,Boris Becker,recuperati_watch,59.8,
 george-afedzi-hughes,George Afedzi Hughes,recuperati_watch,59.8,
+paolo-iacchetti,Paolo Iacchetti,recuperati_watch,59.8,
 oh-sufan,Oh Sufan,recuperati_watch,59.8,
-paolo-iacchetti,Paolo Iacchetti,recuperati_watch,59.7,
-nasirun,Nasirun,recuperati_watch,59.5,
+nasirun,Nasirun,recuperati_watch,59.6,
 gunter-tuzina,Günter Tuzina,recuperati_watch,59.3,
-john-firth-smith,John Firth-Smith,recuperati_watch,58.7,
-he-jian,He Jian,recuperati_watch,58.6,
-ma-jun-ma-jun-2,Ma Jun 马军,recuperati_watch,58.6,
+john-firth-smith,John Firth-Smith,recuperati_watch,58.8,
+he-jian,He Jian,recuperati_watch,58.7,
+ma-jun-ma-jun-2,Ma Jun 马军,recuperati_watch,58.7,
+yang-qian-yang-qian,Yang Qian 杨千,recuperati_watch,58.3,
 arnold-chang,Arnold Chang,recuperati_watch,58.2,
-yang-qian-yang-qian,Yang Qian 杨千,recuperati_watch,58.2,
-ivan-messac,Ivan Messac,recuperati_watch,58.0,
-maria-miesenberger,Maria Miesenberger,recuperati_watch,58.0,
+ivan-messac,Ivan Messac,recuperati_watch,58.1,
+maria-miesenberger,Maria Miesenberger,recuperati_watch,58.1,
 david-bowes,David Bowes,recuperati_watch,57.8,
-nick-lowe,Nick Lowe,recuperati_watch,57.2,
+nick-lowe,Nick Lowe,recuperati_watch,57.3,
 roberto-cortazar,Roberto Cortázar,recuperati_watch,56.9,
-cristiano-pintaldi,Cristiano Pintaldi,recuperati_watch,56.4,
-olivier-gagnere,Olivier Gagnère,recuperati_watch,56.0,
-stewart-macfarlane,Stewart MacFarlane,recuperati_watch,55.9,
+cristiano-pintaldi,Cristiano Pintaldi,recuperati_watch,56.6,
+olivier-gagnere,Olivier Gagnère,recuperati_watch,56.1,
+stewart-macfarlane,Stewart MacFarlane,recuperati_watch,56.0,
 march,MARCH,recuperati_watch,55.7,
 franco-fortunato,Franco Fortunato,recuperati_watch,54.7,
 massimo-gurnari,Massimo Gurnari,recuperati_watch,54.7,

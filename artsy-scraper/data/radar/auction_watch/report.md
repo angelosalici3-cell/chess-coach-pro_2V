@@ -1,10 +1,10 @@
-# Controllo aste del 2026-12-08
+# Controllo aste del 2026-12-10
 
-Artisti controllati: 58. Lotti trovati: 2, di cui nuovi rispetto ai controlli precedenti: 1.
+Artisti controllati: 58. Lotti trovati: 2, di cui nuovi rispetto ai controlli precedenti: 0.
 
 ## Nuovi
 
-- **Chris Johanson**, «Untitled» (Mixed Media) · Rago/Wright/LAMA/Toomey & Co., Rago and LAMA: PRESENT TENSE: Ultra-Contemporary & Street Art · 2026-12-07 · lotto 131 · stima $1,500–$2,500 · offerta attuale $100 · https://www.artsy.net/artwork/chris-johanson-untitled-78
+Nessun lotto nuovo.
 
 ## Tutti i lotti in corso o annunciati
 
